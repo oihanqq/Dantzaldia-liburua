@@ -6,6 +6,8 @@
   python scripts/ads.py informe  --cuenta 1234567890 --dias 30
   python scripts/ads.py terminos --cuenta 1234567890 --dias 30
   python scripts/ads.py ajustes  --cuenta 1234567890
+  python scripts/ads.py zonas Bilbao --cuenta 1234567890
+  python scripts/ads.py ideas "reforma baño,reformar baño" --zona ID --cuenta 1234567890  (acceso Basic)
   python scripts/ads.py crear campanas/ejemplo.json --cuenta 1234567890             (solo valida)
   python scripts/ads.py crear campanas/ejemplo.json --cuenta 1234567890 --ejecutar  (crea EN PAUSA)
   python scripts/ads.py negativas lista.txt --campana ID --cuenta 1234567890 [--ejecutar]
@@ -88,6 +90,15 @@ def revisar(c):
             if a.get("fijar_titulo_1") and a["fijar_titulo_1"] not in tit:
                 err.append(f"[{n}] fijar_titulo_1 no está en la lista de títulos")
     err += [f"Texto destacado de {len(t)} (>25): {t}" for t in c.get("destacados", []) if len(t) > 25]
+    for e in c.get("enlaces", []):
+        if not e.get("url", "").startswith("https://") or "TU-DOMINIO" in e["url"]:
+            err.append(f"Enlace '{e.get('texto')}': pon una url real con https://")
+        if not 1 <= len(e.get("texto", "")) <= 25:
+            err.append(f"Enlace '{e.get('texto')}': el texto debe tener de 1 a 25 caracteres")
+        if len(e.get("lineas", [])) != 2 or any(not 1 <= len(x) <= 35 for x in e["lineas"]):
+            err.append(f"Enlace '{e.get('texto')}': pon 2 líneas de hasta 35 caracteres")
+    if c.get("telefono") and not re.fullmatch(r"\d{9}", c["telefono"]):
+        err.append("telefono: 9 cifras seguidas, sin prefijo")
     return err
 
 
@@ -143,13 +154,24 @@ def operaciones(cli, cid, c):
     for texto in dict.fromkeys(c["negativas"]):
         negativa(cli, nueva("campaign_criterion_operation"), camp.resource_name, texto)
 
-    for texto in c.get("destacados", []):
+    def recurso(tipo):
         a = nueva("asset_operation")
         a.resource_name = f"customers/{cid}/assets/{next(sig)}"
-        a.callout_asset.callout_text = texto
         enlace = nueva("campaign_asset_operation")
         enlace.campaign, enlace.asset = camp.resource_name, a.resource_name
-        enlace.field_type = E.AssetFieldTypeEnum.CALLOUT
+        enlace.field_type = E.AssetFieldTypeEnum[tipo]
+        return a
+
+    for texto in c.get("destacados", []):
+        recurso("CALLOUT").callout_asset.callout_text = texto
+    for e in c.get("enlaces", []):
+        a = recurso("SITELINK")
+        a.final_urls.append(e["url"])
+        a.sitelink_asset.link_text = e["texto"]
+        a.sitelink_asset.description1, a.sitelink_asset.description2 = e["lineas"]
+    if c.get("telefono"):
+        a = recurso("CALL")
+        a.call_asset.country_code, a.call_asset.phone_number = "ES", c["telefono"]
 
     for g in c["grupos"]:
         gr = nueva("ad_group_operation")
@@ -228,6 +250,16 @@ def enviar(cli, cid, ops, ejecutar):
     cli.get_service("GoogleAdsService").mutate(request=pet)
 
 
+def peticion_ideas(cli, cid, semillas, zona, idioma="1003"):
+    pet = cli.get_type("GenerateKeywordIdeasRequest")
+    pet.customer_id = cid
+    pet.language = f"languageConstants/{idioma}"
+    pet.geo_target_constants.append(f"geoTargetConstants/{int(zona)}")
+    pet.keyword_plan_network = cli.enums.KeywordPlanNetworkEnum.GOOGLE_SEARCH
+    pet.keyword_seed.keywords.extend(semillas)
+    return pet
+
+
 def periodo(dias):
     ayer = dt.date.today() - dt.timedelta(days=1)
     return f"segments.date BETWEEN '{ayer - dt.timedelta(days=dias - 1)}' AND '{ayer}'"
@@ -245,7 +277,7 @@ def main():
     s.add_parser("conectar").add_argument("archivo")
     s.add_parser("cuentas")
     s.add_parser("revisar").add_argument("archivo")
-    for n in ("informe", "terminos", "ajustes", "crear", "negativas"):
+    for n in ("informe", "terminos", "ajustes", "crear", "negativas", "zonas", "ideas"):
         q = s.add_parser(n)
         q.add_argument("--cuenta", required=True)
         q.add_argument("--gestor", help="ID de tu cuenta de administrador, si accedes a través de ella")
@@ -256,6 +288,11 @@ def main():
             q.add_argument("--ejecutar", action="store_true")
         if n == "negativas":
             q.add_argument("--campana", required=True)
+        if n == "zonas":
+            q.add_argument("nombre")
+        if n == "ideas":
+            q.add_argument("semillas", help="de 1 a 20 búsquedas separadas por comas")
+            q.add_argument("--zona", required=True, help="ID que devuelve el comando zonas")
     a = p.parse_args()
 
     if a.orden == "conectar":
@@ -294,6 +331,23 @@ def main():
             ops.append(op)
         enviar(cli, cid, ops, a.ejecutar)
         print(f"{len(ops)} negativas {'añadidas' if a.ejecutar else 'validadas; no se ha cambiado nada'}.")
+    elif a.orden == "zonas":
+        pet = cli.get_type("SuggestGeoTargetConstantsRequest")
+        pet.locale, pet.country_code = "es", "ES"
+        pet.location_names.names.append(a.nombre)
+        res = cli.get_service("GeoTargetConstantService").suggest_geo_target_constants(request=pet)
+        tabla(["id", "zona", "tipo"], ([g.id, g.canonical_name, g.target_type]
+              for x in res.geo_target_constant_suggestions for g in [x.geo_target_constant]))
+    elif a.orden == "ideas":
+        semillas = [x.strip() for x in a.semillas.split(",") if x.strip()]
+        if not 1 <= len(semillas) <= 20:
+            sys.exit("Pon de 1 a 20 búsquedas separadas por comas.")
+        res = cli.get_service("KeywordPlanIdeaService").generate_keyword_ideas(
+            request=peticion_ideas(cli, cid, semillas, a.zona))
+        tabla(["palabra", "búsquedas_mes", "competencia", "puja_baja", "puja_alta"],
+              ([r.text, m.avg_monthly_searches, m.competition.name,
+                round(m.low_top_of_page_bid_micros / 1e6, 2), round(m.high_top_of_page_bid_micros / 1e6, 2)]
+               for r in res for m in [r.keyword_idea_metrics]))
     elif a.orden == "informe":
         filas = consultar(cli, cid, f"""SELECT campaign.id, campaign.name, campaign.status,
             metrics.cost_micros, metrics.impressions, metrics.clicks, metrics.conversions,

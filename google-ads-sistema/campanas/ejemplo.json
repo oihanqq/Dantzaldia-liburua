@@ -7,6 +7,10 @@
   "idioma": [1003],
   "negativas": ["empleo", "ofertas de trabajo", "curso", "sueldo", "como hacer", "tutorial", "segunda mano", "leroy merlin", "ikea", "gratis"],
   "destacados": ["Presupuesto por escrito", "Fecha de fin pactada", "Equipo propio"],
+  "telefono": "",
+  "enlaces": [
+    { "texto": "Pide presupuesto", "url": "https://TU-DOMINIO/reforma-banos-bilbao#f", "lineas": ["Cuéntanos qué necesitas", "Te llamamos para medir"] }
+  ],
   "grupos": [
     {
       "nombre": "Reforma de baños",

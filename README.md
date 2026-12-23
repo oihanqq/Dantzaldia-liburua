@@ -5,7 +5,7 @@ Todo está en [`google-ads-sistema/`](google-ads-sistema/). Empieza por la **[gu
 | Carpeta o archivo | Contenido |
 |---|---|
 | `GUIA.md` | Análisis del vídeo, costes, mejoras, montaje y plan de 90 días |
-| `.claude/skills/` | 9 comandos para Claude Code |
+| `.claude/skills/` | 11 comandos para Claude Code |
 | `scripts/` | Conexión con Google Ads y calculadora de rentabilidad |
 | `landing/` | Página con formulario, medición y hoja de contactos |
 | `negocio/` | Oferta, precios, guiones de venta y contrato |

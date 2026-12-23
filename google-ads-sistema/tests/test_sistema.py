@@ -12,6 +12,8 @@ import rentabilidad
 
 EJ = json.loads((RAIZ / "campanas/ejemplo.json").read_text(encoding="utf-8"))
 EJ["grupos"][0]["anuncios"][0]["url"] = "https://example.com/banos"
+EJ["enlaces"][0]["url"] = "https://example.com/banos#f"
+EJ["telefono"] = "944000000"
 
 
 class Pruebas(unittest.TestCase):
@@ -21,11 +23,13 @@ class Pruebas(unittest.TestCase):
     def test_detecta_errores(self):
         c = copy.deepcopy(EJ)
         c["presupuesto_dia"] = 5000
+        c["telefono"] = "+34 944"
+        c["enlaces"][0]["texto"] = "x" * 26
         c["grupos"][0]["palabras"][0]["tipo"] = "BROAD"
         c["grupos"][0]["anuncios"][0]["titulos"][1] = "x" * 31
         c["grupos"][0]["anuncios"] *= 4
         e = "\n".join(ads.revisar(c))
-        for t in ("presupuesto_dia", "BROAD", ">30", "de 1 a 3"):
+        for t in ("presupuesto_dia", "telefono", "Enlace", "BROAD", ">30", "de 1 a 3"):
             self.assertIn(t, e)
 
     def test_operaciones_en_pausa_y_seguras(self):
@@ -46,6 +50,11 @@ class Pruebas(unittest.TestCase):
             neg = [o for o in ops if "campaign_criterion_operation" in o
                    and o.campaign_criterion_operation.create.negative]
             self.assertEqual(len(neg), len(EJ["negativas"]))
+            tipos = [o.campaign_asset_operation.create.field_type.name for o in ops if "campaign_asset_operation" in o]
+            self.assertEqual(sorted(tipos), ["CALL", "CALLOUT", "CALLOUT", "CALLOUT", "SITELINK"])
+        pet = ads.peticion_ideas(cli, "123", ["reforma baño"], "999")
+        self.assertEqual(list(pet.keyword_seed.keywords), ["reforma baño"])
+        self.assertEqual(list(pet.geo_target_constants), ["geoTargetConstants/999"])
 
     def test_rentabilidad(self):
         r = rentabilidad.calcular(3, 5, 10, 8000, 20, 900, 400)
