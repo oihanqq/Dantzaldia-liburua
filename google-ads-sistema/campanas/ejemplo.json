@@ -1,0 +1,41 @@
+{
+  "nombre": "ES | Búsqueda | Reforma de baños | Bilbao",
+  "presupuesto_dia": 25,
+  "puja": "clics",
+  "cpc_max": 3.5,
+  "ubicacion": { "lat": 43.263, "lon": -2.935, "radio_km": 20 },
+  "idioma": [1003],
+  "negativas": ["empleo", "ofertas de trabajo", "curso", "sueldo", "como hacer", "tutorial", "segunda mano", "leroy merlin", "ikea", "gratis"],
+  "destacados": ["Presupuesto por escrito", "Fecha de fin pactada", "Equipo propio"],
+  "grupos": [
+    {
+      "nombre": "Reforma de baños",
+      "palabras": [
+        { "texto": "reforma baño bilbao", "tipo": "PHRASE" },
+        { "texto": "reformar baño bilbao", "tipo": "PHRASE" },
+        { "texto": "empresa reforma baños bilbao", "tipo": "PHRASE" }
+      ],
+      "anuncios": [
+        {
+          "url": "https://TU-DOMINIO/reforma-banos-bilbao",
+          "fijar_titulo_1": "Reforma de Baños en Bilbao",
+          "titulos": [
+            "Reforma de Baños en Bilbao",
+            "Presupuesto por Escrito",
+            "Visita y Medición Sin Coste",
+            "Precio Cerrado Antes de Obra",
+            "Fecha de Fin en Contrato",
+            "Pide Tu Presupuesto Hoy",
+            "Cambio de Bañera por Ducha",
+            "Equipo Propio en Bizkaia"
+          ],
+          "descripciones": [
+            "Reformamos tu baño con precio cerrado y fecha de entrega por escrito. Pide presupuesto.",
+            "Visitamos, medimos y te enviamos un presupuesto detallado. Sin compromiso.",
+            "Un único responsable de principio a fin. Cuéntanos qué necesitas y te llamamos."
+          ]
+        }
+      ]
+    }
+  ]
+}

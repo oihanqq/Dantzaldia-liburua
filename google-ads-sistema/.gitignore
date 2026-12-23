@@ -1,0 +1,10 @@
+# Secretos y datos de clientes: NUNCA a GitHub
+google-ads.yaml
+client_secret*.json
+credentials*.json
+.env*
+clientes/*
+!clientes/.gitkeep
+informes/
+.venv/
+__pycache__/

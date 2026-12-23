@@ -1,0 +1,72 @@
+# Base para negocios de servicios locales en España.
+# REVISA cada línea con el cliente: si imparte cursos, "curso" NO puede estar aquí.
+# Las negativas no cubren todas las variantes: por eso algunas van con y sin acento.
+# Empleo
+empleo
+trabajo de
+ofertas de trabajo
+oferta de empleo
+vacante
+sueldo
+salario
+cuanto gana
+cuánto gana
+curriculum
+infojobs
+convenio
+oposiciones
+# Formación
+curso
+cursos
+formacion profesional
+formación profesional
+fp de
+master
+titulacion
+titulación
+apuntes
+examen
+# Hágalo usted mismo e información
+como hacer
+cómo hacer
+como arreglar
+cómo arreglar
+como reparar
+cómo reparar
+tutorial
+paso a paso
+casero
+bricolaje
+que es
+qué es
+definicion
+definición
+wikipedia
+youtube
+pdf
+plantilla
+dibujo
+fotos de
+# Compra de material
+segunda mano
+wallapop
+milanuncios
+amazon
+leroy merlin
+ikea
+aliexpress
+herramientas
+piezas de
+# Sin intención de pago
+gratis
+gratuito
+subvencion
+subvención
+# Reclamaciones y otros
+denuncia
+reclamacion
+reclamación
+telefono atencion al cliente
+teléfono atención al cliente
+franquicia
+traspaso

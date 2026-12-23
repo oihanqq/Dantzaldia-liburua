@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reforma de baños en Bilbao | NOMBRE-NEGOCIO</title>
+<meta name="description" content="Reforma de baños en Bilbao con precio cerrado y fecha de entrega por escrito.">
+<!-- Página solo para anuncios: no compite con la web en el buscador -->
+<meta name="robots" content="noindex">
+<script>
+/* ===== 1. RELLENA ESTO ===== */
+const CONFIG = {
+  formulario: "",            // URL de la aplicación web de Apps Script (termina en /exec)
+  etiquetaGoogle: "",        // AW-XXXXXXXXX
+  conversionFormulario: "",  // AW-XXXXXXXXX/etiqueta
+  conversionLlamada: "",     // AW-XXXXXXXXX/etiqueta
+  servicio: "Reforma de baños Bilbao"
+};
+/* ===== 2. Consentimiento: todo denegado hasta que la persona acepte ===== */
+window.dataLayer = window.dataLayer || [];
+function gtag(){ dataLayer.push(arguments); }
+gtag("consent", "default", { ad_storage:"denied", ad_user_data:"denied", ad_personalization:"denied", analytics_storage:"denied" });
+function cargarGoogle(){
+  if (!CONFIG.etiquetaGoogle || window.googleCargado) return;
+  window.googleCargado = true;
+  gtag("consent", "update", { ad_storage:"granted", ad_user_data:"granted", ad_personalization:"granted", analytics_storage:"granted" });
+  gtag("js", new Date());
+  gtag("config", CONFIG.etiquetaGoogle);
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(CONFIG.etiquetaGoogle);
+  document.head.appendChild(s);
+}
+</script>
+<style>
+:root{--tinta:#17242b;--suave:#53636b;--fondo:#f5f7f6;--marca:#0d5c63;--accion:#c2410c;--linea:#d5dddb}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.55 system-ui,sans-serif;color:var(--tinta);background:var(--fondo)}
+.c{max-width:1080px;margin:auto;padding:0 20px}
+header{background:#fff;border-bottom:1px solid var(--linea)}
+header .c{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:68px}
+a.tel{color:var(--marca);font-weight:700;text-decoration:none;white-space:nowrap;padding:12px 0}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;padding:52px 20px;align-items:start}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.1;margin:0 0 16px;text-wrap:balance}
+h2{font-size:1.6rem;margin:0 0 16px}
+.lead{font-size:1.15rem;color:var(--suave);max-width:34em}
+ul.ok{padding:0;list-style:none}ul.ok li{padding:7px 0 7px 30px;position:relative}
+ul.ok li::before{content:"✓";position:absolute;left:0;color:var(--marca);font-weight:800}
+form{background:#fff;border:1px solid var(--linea);border-radius:12px;padding:26px}
+label{display:block;font-weight:600;margin:14px 0 5px}
+input,textarea{width:100%;font:inherit;padding:12px;border:1px solid #87969b;border-radius:7px;background:#fff;color:inherit}
+label.chk{display:flex;gap:10px;font-weight:400;font-size:.9rem}label.chk input{width:20px;height:20px;flex:none}
+button{font:inherit;font-weight:700;padding:14px 20px;border:0;border-radius:7px;cursor:pointer;background:var(--accion);color:#fff}
+form button{width:100%;margin-top:16px}button:disabled{opacity:.6}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+#estado{margin:12px 0 0;font-weight:600}
+.oculto{position:absolute;left:-9999px}
+section{padding:48px 0;border-top:1px solid var(--linea)}
+ol{padding-left:22px}ol li{margin:10px 0}
+footer{padding:28px 0 120px;font-size:.9rem;color:var(--suave)}footer a{color:inherit}
+#cookies{position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid var(--linea);padding:16px 20px;box-shadow:0 -6px 24px #0002}
+#cookies div{max-width:1080px;margin:auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#cookies p{margin:0;flex:1 1 300px;font-size:.92rem}#cookies button{background:var(--marca);padding:11px 20px}
+[hidden]{display:none!important}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:28px;padding-top:32px}}
+</style>
+</head>
+<body>
+<header><div class="c"><strong>NOMBRE-NEGOCIO</strong><a class="tel" href="tel:+34000000000">Llamar: 000 000 000</a></div></header>
+<main>
+<div class="c hero">
+  <div>
+    <h1>Reforma de baños en Bilbao</h1>
+    <p class="lead">Precio cerrado y fecha de entrega por escrito, antes de empezar la obra.</p>
+    <!-- Deja solo lo que el negocio cumpla de verdad -->
+    <ul class="ok"><li>Visita y medición sin coste</li><li>Presupuesto detallado por partidas</li><li>Un único responsable de toda la obra</li></ul>
+  </div>
+  <form id="f">
+    <h2>Pide tu presupuesto</h2>
+    <label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="name" maxlength="100" required>
+    <label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" autocomplete="tel" pattern="[0-9+ ]{9,16}" title="Escribe un teléfono válido" required>
+    <label for="mensaje">¿Qué necesitas?</label><textarea id="mensaje" name="mensaje" rows="3" maxlength="1000"></textarea>
+    <div class="oculto" aria-hidden="true"><label>No rellenar<input name="web" tabindex="-1" autocomplete="off"></label></div>
+    <label class="chk"><input type="checkbox" name="privacidad" value="sí" required><span>He leído la <a href="/privacidad">política de privacidad</a> y quiero que me contactéis por esta solicitud.</span></label>
+    <button>Quiero mi presupuesto</button>
+    <p id="estado" role="status"></p>
+  </form>
+</div>
+<section><div class="c"><h2>Cómo trabajamos</h2><ol><li><strong>Hablamos.</strong> Nos cuentas qué quieres cambiar.</li><li><strong>Medimos.</strong> Visitamos el baño y vemos las instalaciones.</li><li><strong>Presupuesto.</strong> Recibes el precio desglosado y la fecha.</li></ol></div></section>
+<section><div class="c"><h2>Opiniones de clientes</h2><p>[Pon aquí reseñas REALES con permiso, fotos de trabajos propios y un vídeo corto. Si aún no tienes, borra esta sección.]</p></div></section>
+</main>
+<footer><div class="c">NOMBRE LEGAL · NIF · Dirección · <a href="/aviso-legal">Aviso legal</a> · <a href="/privacidad">Privacidad</a> · <a href="/cookies">Cookies</a> · <a href="#" id="cambiar">Cambiar mi elección</a></div></footer>
+<div id="cookies" role="region" aria-label="Cookies"><div><p>Usamos cookies de Google para medir los anuncios y volver a mostrarte publicidad. Tú decides. <a href="/cookies">Más información</a></p><button id="no">Rechazar</button><button id="si">Aceptar</button></div></div>
+<script>
+const cookies = document.getElementById("cookies");
+const leer = k => { try { return localStorage.getItem(k); } catch { return null; } };
+const elegir = v => { try { localStorage.setItem("consentimiento", v); } catch {} cookies.hidden = true; if (v === "si") cargarGoogle(); };
+if (leer("consentimiento")) { cookies.hidden = true; if (leer("consentimiento") === "si") cargarGoogle(); }
+document.getElementById("si").onclick = () => elegir("si");
+document.getElementById("no").onclick = () => elegir("no");
+// Retirar el permiso es tan fácil como darlo
+document.getElementById("cambiar").onclick = e => { e.preventDefault(); try { localStorage.removeItem("consentimiento"); } catch {} location.reload(); };
+
+function conversion(id, extra = {}) { if (id && window.googleCargado) gtag("event", "conversion", { send_to: id, ...extra }); }
+document.querySelectorAll('a[href^="tel:"]').forEach(a => a.addEventListener("click", () => conversion(CONFIG.conversionLlamada)));
+
+const f = document.getElementById("f"), estado = document.getElementById("estado");
+f.addEventListener("submit", async e => {
+  e.preventDefault();
+  const boton = f.querySelector("button"), datos = new URLSearchParams(new FormData(f)), url = new URLSearchParams(location.search);
+  // El identificador del clic une este contacto con el anuncio que lo trajo
+  for (const k of ["gclid", "gbraid", "wbraid", "utm_campaign", "utm_term"]) datos.set(k, (url.get(k) || "").slice(0, 300));
+  const id = Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+  datos.set("id", id); datos.set("servicio", CONFIG.servicio);
+  boton.disabled = true; estado.textContent = "Enviando…";
+  try {
+    if (!CONFIG.formulario) throw new Error("Falta configurar el formulario");
+    const r = await fetch(CONFIG.formulario, { method: "POST", body: datos });
+    if (!(await r.json()).ok) throw new Error("No guardado");
+    conversion(CONFIG.conversionFormulario, { transaction_id: id });   // solo cuenta si se guardó de verdad
+    f.reset(); estado.textContent = "Recibido. Te llamamos lo antes posible.";
+  } catch (err) {
+    console.error(err);
+    estado.textContent = "No se ha podido enviar. Llámanos por teléfono, por favor.";
+  } finally { boton.disabled = false; }
+});
+</script>
+</body>
+</html>
