@@ -10,6 +10,13 @@ Todo está en [`google-ads-sistema/`](google-ads-sistema/). Empieza por la **[gu
 | `landing/` | Página con formulario, medición y hoja de contactos |
 | `negocio/` | Oferta, precios, guiones de venta y contrato |
 
-## Web de herramientas con AdSense
+## Web para extranjeros con casa en España
 
-Estrategia, plan y primera versión de la web para extranjeros con casa en España: [`adsense-sistema/GUIA.md`](adsense-sistema/GUIA.md).
+Plan completo, web terminada y material de venta. Empieza por [`adsense-sistema/GUIA.md`](adsense-sistema/GUIA.md).
+
+| Archivo | Contenido |
+|---|---|
+| `GUIA.md` | La idea, el dinero y los pasos |
+| `APROBACION.md` | Cómo pedir AdSense y qué hacer si la rechazan |
+| `TRAFICO.md` | Cómo conseguir visitas, semana a semana |
+| `captacion/` | Guiones, correos y acuerdo con la gestoría |

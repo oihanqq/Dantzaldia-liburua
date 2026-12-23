@@ -1,27 +1,72 @@
 {
-"locale":"nl-NL","slug":"nl","nombre":"Nederlands",
-"titulo":"Belasting tweede huis Spanje berekenen: 2026 en 2027 (Modelo 210)",
-"desc":"Bereken de Spaanse belasting op uw niet-verhuurde vakantiehuis, vergelijk 2026 met de nieuwe schijven van 2027 en bewaar de nieuwe aangiftetermijnen.",
-"h1":"Hoeveel belasting betaalt u over uw huis in Spanje, nu en met de regels voor 2027?",
-"intro":"Voor niet-residenten met een huis in Spanje dat niet wordt verhuurd. Spanje belast daarover elk jaar een fictief inkomen, via Modelo 210. De termijnen zijn veranderd en voor 2027 verandert ook de berekening.",
-"f_anio":"Belastingjaar","f_valor":"Kadastrale waarde (€)","a_valor":"Deze staat als “valor catastral” op uw IBI-aanslag. Vul de waarde van de hele woning in.",
-"f_sin":"Ik heb nog geen kadastrale waarde (vul dan de aankoopprijs in)",
-"f_tipo":"Waar bent u fiscaal inwoner?","o_ue":"EU, IJsland, Noorwegen of Liechtenstein (19%)","o_no":"Verenigd Koninkrijk, Zwitserland, VS of elders (24%)",
-"f_rev":"Zijn de kadastrale waarden in de gemeente sinds 1 januari 2012 algemeen herzien?","o_si":"Ja (1,1%)","o_nor":"Nee (2%)","o_nose":"Weet ik niet: toon beide",
-"f_dias":"Dagen in bezit en niet verhuurd in het jaar","f_cuota":"Uw eigendomsaandeel (%)","a_cuota":"Een stel met ieder de helft: vul 50 in en bereken het per persoon.",
-"f_otros":"Uw aandeel in de kadastrale waarde van andere niet-verhuurde woningen in Spanje (€)","a_otros":"Telt pas mee vanaf 2027, als de waarden worden opgeteld.",
-"anuncio":"Advertentie","boton":"Berekenen","r_titulo":"Uw schatting","r_renta":"Fictief inkomen","r_impuesto":"Belasting voor u","r_plazo":"Aangifteperiode","r_comp":"Zelfde huis, belastingjaar 2026 → 2027","r_entre":"tot","r_cal":"Bewaar de data in mijn agenda","evento":"Modelo 210 Spanje, belastingjaar",
-"r_aviso2027":"Voor 2027 zijn alle ingevulde woningen meegeteld. Hoe de belastingdienst de schijven in het formulier voor niet-residenten toepast, is nog niet volledig uitgelegd. Zie dit dus als een vroege schatting.",
-"e_valor":"Vul een bedrag boven 0 in.","e_dias":"Vul 1 tot 365 dagen in.","e_cuota":"Vul een aandeel tussen 0 en 100 in.","e_otros":"Vul 0 of meer in.",
-"secciones":[
-["Wat er verandert, in het kort","<ul><li><strong>Belastingjaar 2025:</strong> aangifte uiterlijk 31 december 2026. Deze termijn is niet veranderd.</li><li><strong>Belastingjaar 2026:</strong> aangifte van 1 april tot en met 31 december 2027. Automatische incasso kan tot en met 23 december 2027.</li><li><strong>Vanaf 1 januari 2027:</strong> het formulier vraagt naar het aantal dagen en uw eigendomsaandeel.</li><li><strong>Belastingjaar 2027 (aangifte in 2028):</strong> in plaats van vast 1,1% of 2% gelden er schijven over de totale kadastrale waarde.</li></ul>"],
-["De nieuwe schijven voor belastingjaar 2027","<table><thead><tr><th>Deel van de totale kadastrale waarde</th><th>Fictief inkomen</th></tr></thead><tbody><tr><td>Tot € 100.000</td><td>1,1%</td></tr><tr><td>€ 100.000 tot € 500.000</td><td>1,5%</td></tr><tr><td>€ 500.000 tot € 1.000.000</td><td>2%</td></tr><tr><td>Boven € 1.000.000</td><td>3%</td></tr></tbody></table><p>Elk percentage geldt alleen voor het deel binnen de schijf. Rekent u nu met 2% en hebt u één gewone woning, dan betaalt u waarschijnlijk minder. Rekent u met 1,1% en ligt uw aandeel boven € 100.000, dan betaalt u meer.</p>"],
-["Een rekenvoorbeeld","<p>Een inwoner van Nederland bezit in zijn eentje een appartement met een kadastrale waarde van € 150.000, in een gemeente die na 2012 is herzien, en verhuurt het nooit.</p><ul><li><strong>2026:</strong> € 150.000 × 1,1% = € 1.650. Bij 19% is de belasting <strong>€ 313,50</strong>.</li><li><strong>2027:</strong> € 1.100 over de eerste € 100.000 plus € 750 over de overige € 50.000 = € 1.850. Bij 19% is de belasting <strong>€ 351,50</strong>.</li></ul>"],
-["Wat deze calculator niet berekent","<p>Huurinkomsten, verkoop, vermogensbelasting en woningen in Baskenland of Navarra, die een eigen belastingdienst hebben. Ook wat u in Nederland of België moet aangeven, zit er niet in. Vraag in die gevallen, of als u eerdere jaren hebt gemist, een belastingadviseur.</p>"],
-["Officiële bronnen","<ul><li><a href=\"https://sede.agenciatributaria.gob.es/Sede/en_gb/todas-gestiones/impuestos-tasas/impuesto-sobre-renta-no-residentes/modelo-210-irnr______a-no-residentes-permanente_/nota-modificaciones-plazos-presentacion-modelo-210.html\">Spaanse belastingdienst: nieuwe termijnen Modelo 210 (Engels)</a></li><li><a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a85\">Wet inkomstenbelasting, artikel 85 (Spaans)</a></li><li><a href=\"https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20823\">Real Decreto-ley 29/2026 (Spaans)</a></li></ul>"]
-],
-"aviso":"Dit is een schatting ter oriëntatie, geen belastingadvies. Wij zijn niet de Spaanse belastingdienst en hebben er geen band mee.",
-"revisado":"Gecontroleerd met de officiële bronnen op","legal":"Over ons, juridische informatie en privacy","volver":"Terug naar de calculator",
-"legal_html":"<h2>Wie deze website beheert</h2><p>{titular}, {nif}, {direccion}. Contact: {email}.</p><h2>Hoe wij werken</h2><p>Elke formule en datum komt uit de officiële bronnen die op de calculatorpagina staan. Wij vermelden de datum van de laatste controle. Ziet u een fout, schrijf ons dan en wij verbeteren die.</p><h2>Privacy</h2><p>De calculator werkt in uw browser. De bedragen die u invult, worden niet naar ons gestuurd en niet bewaard.</p>{anuncios}",
-"legal_anuncios":"<h2>Advertenties</h2><p>Deze website toont advertenties van Google AdSense. Google en zijn partners kunnen cookies gebruiken om advertenties te tonen en te meten. In de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitserland wordt u eerst om uw keuze gevraagd en u kunt die later wijzigen. <a href=\"https://policies.google.com/technologies/partner-sites\">Hoe Google gegevens gebruikt van sites die zijn diensten gebruiken</a>.</p>"
+ "locale": "nl-NL",
+ "slug": "nl",
+ "nombre": "Nederlands",
+ "titulo": "Belasting tweede huis Spanje berekenen: 2026 en 2027 (Modelo 210)",
+ "desc": "Bereken de Spaanse belasting op uw niet-verhuurde vakantiehuis, vergelijk 2026 met de nieuwe schijven van 2027 en bewaar de nieuwe aangiftetermijnen.",
+ "h1": "Hoeveel belasting betaalt u over uw huis in Spanje, nu en met de regels voor 2027?",
+ "intro": "Voor niet-residenten met een huis in Spanje dat niet wordt verhuurd. Spanje belast daarover elk jaar een fictief inkomen, via Modelo 210. De termijnen zijn veranderd en voor 2027 verandert ook de berekening.",
+ "f_anio": "Belastingjaar",
+ "f_valor": "Kadastrale waarde (€)",
+ "a_valor": "Deze staat als “valor catastral” op uw IBI-aanslag. Vul de waarde van de hele woning in.",
+ "f_sin": "Ik heb nog geen kadastrale waarde (vul dan de aankoopprijs in)",
+ "f_tipo": "Waar bent u fiscaal inwoner?",
+ "o_ue": "EU, IJsland, Noorwegen of Liechtenstein (19%)",
+ "o_no": "Verenigd Koninkrijk, Zwitserland, VS of elders (24%)",
+ "f_rev": "Zijn de kadastrale waarden in de gemeente sinds 1 januari 2012 algemeen herzien?",
+ "o_si": "Ja (1,1%)",
+ "o_nor": "Nee (2%)",
+ "o_nose": "Weet ik niet: toon beide",
+ "f_dias": "Dagen in bezit en niet verhuurd in het jaar",
+ "f_cuota": "Uw eigendomsaandeel (%)",
+ "a_cuota": "Een stel met ieder de helft: vul 50 in en bereken het per persoon.",
+ "f_otros": "Uw aandeel in de kadastrale waarde van andere niet-verhuurde woningen in Spanje (€)",
+ "a_otros": "Telt pas mee vanaf 2027, als de waarden worden opgeteld.",
+ "anuncio": "Advertentie",
+ "boton": "Berekenen",
+ "r_titulo": "Uw schatting",
+ "r_renta": "Fictief inkomen",
+ "r_impuesto": "Belasting voor u",
+ "r_plazo": "Aangifteperiode",
+ "r_comp": "Zelfde huis, belastingjaar 2026 → 2027",
+ "r_entre": "tot",
+ "r_cal": "Bewaar de data in mijn agenda",
+ "evento": "Modelo 210 Spanje, belastingjaar",
+ "r_aviso2027": "Voor 2027 zijn alle ingevulde woningen meegeteld. Hoe de belastingdienst de schijven in het formulier voor niet-residenten toepast, is nog niet volledig uitgelegd. Zie dit dus als een vroege schatting.",
+ "e_valor": "Vul een bedrag boven 0 in.",
+ "e_dias": "Vul 1 tot 365 dagen in.",
+ "e_cuota": "Vul een aandeel tussen 0 en 100 in.",
+ "e_otros": "Vul 0 of meer in.",
+ "secciones": [
+  [
+   "Wat er verandert, in het kort",
+   "<ul><li><strong>Belastingjaar 2025:</strong> aangifte uiterlijk 31 december 2026. Deze termijn is niet veranderd.</li><li><strong>Belastingjaar 2026:</strong> aangifte van 1 april tot en met 31 december 2027. Automatische incasso kan tot en met 23 december 2027.</li><li><strong>Vanaf 1 januari 2027:</strong> het formulier vraagt naar het aantal dagen en uw eigendomsaandeel.</li><li><strong>Belastingjaar 2027 (aangifte in 2028):</strong> in plaats van vast 1,1% of 2% gelden er schijven over de totale kadastrale waarde.</li></ul>"
+  ],
+  [
+   "De nieuwe schijven voor belastingjaar 2027",
+   "<table><thead><tr><th>Deel van de totale kadastrale waarde</th><th>Fictief inkomen</th></tr></thead><tbody><tr><td>Tot € 100.000</td><td>1,1%</td></tr><tr><td>€ 100.000 tot € 500.000</td><td>1,5%</td></tr><tr><td>€ 500.000 tot € 1.000.000</td><td>2%</td></tr><tr><td>Boven € 1.000.000</td><td>3%</td></tr></tbody></table><p>Elk percentage geldt alleen voor het deel binnen de schijf. Rekent u nu met 2% en hebt u één gewone woning, dan betaalt u waarschijnlijk minder. Rekent u met 1,1% en ligt uw aandeel boven € 100.000, dan betaalt u meer.</p>"
+  ],
+  [
+   "Een rekenvoorbeeld",
+   "<p>Een inwoner van Nederland bezit in zijn eentje een appartement met een kadastrale waarde van € 150.000, in een gemeente die na 2012 is herzien, en verhuurt het nooit.</p><ul><li><strong>2026:</strong> € 150.000 × 1,1% = € 1.650. Bij 19% is de belasting <strong>€ 313,50</strong>.</li><li><strong>2027:</strong> € 1.100 over de eerste € 100.000 plus € 750 over de overige € 50.000 = € 1.850. Bij 19% is de belasting <strong>€ 351,50</strong>.</li></ul>"
+  ],
+  [
+   "Wat deze calculator niet berekent",
+   "<p>Huurinkomsten, verkoop, vermogensbelasting en woningen in Baskenland of Navarra, die een eigen belastingdienst hebben. Ook wat u in Nederland of België moet aangeven, zit er niet in. Vraag in die gevallen, of als u eerdere jaren hebt gemist, een belastingadviseur.</p>"
+  ],
+  [
+   "Officiële bronnen",
+   "<ul><li><a href=\"https://sede.agenciatributaria.gob.es/Sede/en_gb/todas-gestiones/impuestos-tasas/impuesto-sobre-renta-no-residentes/modelo-210-irnr______a-no-residentes-permanente_/nota-modificaciones-plazos-presentacion-modelo-210.html\">Spaanse belastingdienst: nieuwe termijnen Modelo 210 (Engels)</a></li><li><a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a85\">Wet inkomstenbelasting, artikel 85 (Spaans)</a></li><li><a href=\"https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20823\">Real Decreto-ley 29/2026 (Spaans)</a></li></ul>"
+  ]
+ ],
+ "aviso": "Dit is een schatting ter oriëntatie, geen belastingadvies. Wij zijn niet de Spaanse belastingdienst en hebben er geen band mee.",
+ "revisado": "Gecontroleerd met de officiële bronnen op",
+ "legal": "Over ons, juridische informatie en privacy",
+ "volver": "Terug naar de calculator",
+ "legal_html": "<h2>Wie deze website beheert</h2><p>{titular}, {nif}, {direccion}. Contact: {email}.</p><h2>Hoe wij werken</h2><p>Elke formule en datum komt uit de officiële bronnen die op de calculatorpagina staan. Wij vermelden de datum van de laatste controle. Ziet u een fout, schrijf ons dan en wij verbeteren die.</p><h2>Privacy</h2><p>De calculator werkt in uw browser. De bedragen die u invult, worden niet naar ons gestuurd en niet bewaard.</p>{anuncios}",
+ "legal_anuncios": "<h2>Advertenties</h2><p>Deze website toont advertenties van Google AdSense. Google en zijn partners kunnen cookies gebruiken om advertenties te tonen en te meten. In de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitserland wordt u eerst om uw keuze gevraagd en u kunt die later wijzigen. <a href=\"https://policies.google.com/technologies/partner-sites\">Hoe Google gegevens gebruikt van sites die zijn diensten gebruiken</a>.</p>",
+ "r_ejemplo": "Voorbeeldcijfers. Vul uw eigen cijfers in.",
+ "r_imprimir": "Afdrukken of als pdf opslaan",
+ "saltar": "Naar de inhoud",
+ "inicio": "Start"
 }

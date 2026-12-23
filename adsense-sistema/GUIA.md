@@ -1,269 +1,179 @@
-# Ganar dinero con Claude y Google AdSense: la mejor idea y cómo hacerla
+# El plan completo: idea, web, aprobación, visitas y dinero
 
-Investigación cerrada el 23 de diciembre de 2026. Las cifras marcadas como **supuesto** son estimaciones mías, no datos.
+Revisado el 23 de diciembre de 2026. Lo marcado como **supuesto** es una estimación mía.
 
-## 1. La respuesta corta
+| Si quieres… | Abre |
+|---|---|
+| Entender la idea y saber qué hacer cada semana | Esta guía |
+| Conseguir que AdSense la apruebe | [`APROBACION.md`](APROBACION.md) |
+| Conseguir visitas | [`TRAFICO.md`](TRAFICO.md) |
+| Copiar mensajes y el acuerdo con la gestoría | [`captacion/`](captacion/) |
+| Ver el caso real y los vídeos | [`CASOS-Y-VIDEOS.md`](CASOS-Y-VIDEOS.md) |
 
-**La idea:** una web pequeña de herramientas gratuitas, en inglés, alemán y holandés, para **extranjeros que tienen casa en España**. La primera herramienta calcula su impuesto anual (modelo 210).
+## 1. La idea
 
-**Por qué esta:**
+> **Una web gratuita que dice a los extranjeros con casa en España cuánto les cuesta ponerse al día con Hacienda. Una gestoría paga por los clientes que llegan, y la publicidad suma después.**
 
-1. **La ley acaba de cambiar.** El 1 de enero de 2027 cambia el formulario, el 1 de abril empieza el nuevo plazo y, para el año fiscal 2027, cambia la fórmula. Las calculadoras que solo aplican el 1,1 % o el 2 % se quedan anticuadas.
-2. **El público viene de países que interesan a los anunciantes.** Journey, una red que puede sustituir a AdSense, pide visitas de EE. UU., Reino Unido, Canadá, Australia, Alemania, Francia o Países Bajos.
-3. **Hay poca oferta en alemán y holandés.** Encontré muchas calculadoras en inglés. En una búsqueda por idioma no me salió ninguna en alemán, holandés ni francés, solo artículos. No demuestra que no existan.
-4. **La necesidad se repite cada año.** No es una moda.
-5. **Puede ganar por dos vías:** anuncios y comisiones de servicios que esas personas ya contratan.
+La pieza central es la **calculadora de años atrasados**. El visitante marca los años que no presentó y ve el impuesto, el recargo y los intereses de cada uno.
 
-**Lo que no es:** dinero fácil ni rápido. El mejor caso real que encontré estuvo meses casi sin visitas y tardó cerca de un año en llegar a unos 1.000 $ al mes. Poco después perdió la mitad de los clics de Google.
+### Por qué es más fuerte que la de antes
 
-## 2. Qué enseña el mejor caso real
-
-CountryTaxCalc.com es de Daniel Kloss, que no sabía programar y la hizo con Claude Code.
-
-| Dato | Cifra | Fuente |
+| | Antes: vivir de AdSense | Ahora: años atrasados + gestoría + anuncios |
 |---|---|---|
-| Ingresos | 1.000 $ en 30 días (los declara él) | [Niche Site Growth, sept. 2026](https://nichesitegrowth.beehiiv.com/p/new-post-8a6c) |
-| Red de anuncios | Raptive, desde 25.000 páginas vistas al mes. **No usó AdSense** | Vídeo |
-| Ingresos por anuncios en total | Unos 4.500 $ en sus primeros 3 a 5 meses con anuncios | Vídeo |
-| Ingreso por 1.000 | Unos 15 $, con más del 50 % del público en EE. UU. | Vídeo |
-| Páginas | Más de 2.000 en Google | Vídeo |
-| Arranque | Casi cero visitas durante meses; despegó entre abril y junio de 2026 | [Página del autor](https://www.bevizio.com/skills) |
-| Visitas | 2.070 al día en otoño de 2026 | [Página del autor](https://www.bevizio.com/skills) |
-| Caída | En noviembre los clics de Google bajaron a cerca de la mitad | [Página del autor](https://www.bevizio.com/skills) |
-| Dónde se cayó | Sobre todo en unas 1.000 páginas «país X contra país Y» | [Análisis de 8 casos](https://usereach.ai/blog/scaled-content-abuse) |
+| ¿Quién paga? | Google, por visita | Una gestoría, por cliente; después, Google |
+| ¿Depende de que Google te apruebe? | Sí | No para cobrar lo primero |
+| Visitas necesarias | Muchas | Pocas, pero con un problema urgente |
+| ¿Por qué actúa el visitante? | Curiosidad | Cada mes de retraso puede sumar un 1 % |
 
-«Vídeo» es [la entrevista a Kloss](https://www.youtube.com/watch?v=_PHj1XCFy4k), según el resumen que hizo NotebookLM el 23 de diciembre de 2026. La entrevista no menciona la caída de noviembre.
+### En qué me apoyo
 
-**Cuidado con los 15 $:** son de otra red y de un público sobre todo estadounidense. Con AdSense y visitas europeas, lo prudente es esperar menos.
+- **La ley premia darse prisa.** Quien presenta tarde antes de que le escriba Hacienda paga un recargo: 1 % más 1 % por mes completo, y 15 % más intereses pasados 12 meses. [Ley General Tributaria, art. 27](https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a27).
+- **Un caso son muchos formularios.** Una pareja con cuatro años sin presentar necesita ocho: uno por persona y año.
+- **Hay hueco.** En mi búsqueda aparecieron artículos sobre años atrasados, pero ninguna calculadora. No demuestra que no exista ninguna.
+- **El momento es bueno.** En 2027 cambian el formulario, los plazos y la fórmula. [Nota de la Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/en_gb/todas-gestiones/impuestos-tasas/impuesto-sobre-renta-no-residentes/modelo-210-irnr______a-no-residentes-permanente_/nota-informativa-general-sobre-modificaciones-2027.html).
 
-**Cómo trabajó, según el vídeo:**
+**Lo que no sé:** cuánta gente busca esto al mes. Nadie me ha dado ese dato. Por eso el plan mide pronto y tiene fechas para parar.
 
-1. Dedicó media hora a elegir el tema. Descartó una calculadora de edad de perros por la competencia y vio que las de impuestos eran incómodas de usar.
-2. Empezó con 20 a 40 países. Al revisarlos descubrió muchos datos falsos de la IA y obligó a Claude a comprobar cada cifra en webs oficiales.
-3. Hizo que Claude convirtiera la documentación de Google en una lista de control para revisar cada página.
-4. Conectó Claude a Search Console y Bing para ver qué búsquedas ya mostraban su web.
-5. Esperó a tener muchas visitas antes de poner anuncios.
-6. No compró enlaces: otras webs citaron sus datos.
-7. Creó una API de su calculadora que piensa cobrar a empresas.
+### Alternativas que descarté
 
-**Qué copiar:** datos oficiales, revisión de cada cifra, una herramienta más cómoda que las demás y mejora de las páginas que Google ya muestra en los puestos 8 a 20.
+| Idea | Por qué no |
+|---|---|
+| Vender una calculadora de compra a inmobiliarias | [Foxes](https://foxes.es/calculator-for-your-site/) ya la regala con la marca de la agencia |
+| Comisiones de hipotecas | La intermediación hipotecaria está regulada y exige registro |
+| Un micro-SaaS | La cifra que encontré es de [unos 500 $ al mes de mediana y 12-18 meses hasta 1.000 $](https://superframeworks.com/articles/best-micro-saas-ideas-solopreneurs) |
+| Miles de páginas hechas con IA | Google lo trata como contenido de poco valor. Es el mayor riesgo de rechazo |
+| Presentar tú los impuestos | Exige conocimientos y responsabilidad. Que lo haga la gestoría |
 
-**Qué no copiar:** las páginas en serie. Él mismo reconoce que las creó más rápido de lo que podía hacerlas útiles.
+## 2. De dónde sale el dinero, por orden
 
-## 3. Ideas que comparé
+### Primero: una gestoría que paga por cliente
 
-Notas de 1 a 5 (5 es mejor), según mi criterio.
+Encontré precios de unos 30 € a 79 € por formulario en servicios en línea ([Spaintaxform](https://spaintaxform.com/en/non-resident-tax-calculator), [Espaytax](https://espaytax.com/en/), [Estity](https://estity.com/en/declare-imputed-income/)). Con 40 €, un caso de ocho formularios son **320 €** para la gestoría. Hay margen para pagarte.
 
-| Idea | Valor del público | Competencia | Oportunidad ahora | Riesgo con Google | Total |
-|---|---:|---:|---:|---:|---:|
-| **Extranjeros con casa en España** | 5 | 3 | 5 | 3 | **16** |
-| Ayudas para reformas | 4 | 1 | 4 | 3 | 12 |
-| Cuota de autónomos y sueldo neto | 4 | 1 | 4 | 2 | 11 |
-| Comunidades de vecinos | 3 | 2 | 2 | 3 | 10 |
-| Blog con cientos de artículos de IA | 2 | 1 | 1 | 1 | 5 |
-
-- **Ayudas para reformas** era mi favorita al principio. La descarté porque [Renhata](https://renhata.es/) y [Guía Reformas](https://guiareformas.es/ayudas/convocatorias-abiertas/) ya revisan las convocatorias a diario.
-- **Comunidades de vecinos** ya tiene al menos ocho calculadoras gratuitas.
-- **La lección:** con IA, hacer una calculadora ya no es una ventaja. La ventaja está en el momento, los idiomas, la exactitud y en conseguir que otros la compartan.
-
-## 4. Qué cambia exactamente en el impuesto
-
-| Año fiscal | Cuándo se presenta | Cómo se calcula la renta |
+| Forma de cobro | Propuesta para empezar | Cuándo conviene |
 |---|---|---|
-| 2025 | Hasta el 31 de diciembre de 2026 | 1,1 % o 2 % del valor catastral |
-| 2026 | Del 1 de abril al 31 de diciembre de 2027 | 1,1 % o 2 % |
-| 2027 | Del 1 de abril al 31 de diciembre de 2028 | Escala: 1,1 % hasta 100.000 €, 1,5 % hasta 500.000 €, 2 % hasta 1.000.000 € y 3 % por encima |
+| **Por cliente que contrata** | 15 % de lo facturado, o 40 € fijos | Al principio: la gestoría no arriesga |
+| Cuota mensual | 150 € al mes por ser la única recomendada | Cuando ya le llegan clientes |
 
-Sobre esa renta se paga el 19 % (UE, Islandia, Noruega y Liechtenstein) o el 24 % (el resto, incluidos Reino Unido y Suiza).
+Cuentas con 1.000 visitas al mes, todo **supuesto**:
 
-Fuentes: [plazos, Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/impuesto-sobre-renta-no-residentes/modelo-210-irnr______a-no-residentes-permanente_/nota-modificaciones-plazos-presentacion-modelo-210.html), [artículo 85, BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a85) y [Real Decreto-ley 29/2026](https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20823).
+| | Prudente | Medio |
+|---|---:|---:|
+| Pulsan el enlace de la gestoría | 1 % → 10 | 3 % → 30 |
+| Contratan | 15 % → 1 o 2 | 20 % → 6 |
+| A 40 € por cliente | **40-80 €** | **240 €** |
+| Lo mismo solo con anuncios, a 5 € por 1.000 | 5 € | 5 € |
 
-**Duda abierta:** falta que Hacienda explique cómo aplicará la escala en el formulario de no residentes. La web lo avisa. Hay que revisarlo cuando se publique.
+### Después: publicidad
 
-## 5. Cuánto se puede ganar
+| Visitas al mes | 5 € por 1.000 | 10 € por 1.000 |
+|---:|---:|---:|
+| 3.000 | 15 € | 30 € |
+| 10.000 | 50 € | 100 € |
+| 30.000 | 150 € | 300 € |
 
-### Lo que enseñan otros paneles de AdSense
+Google paga al llegar a 70 €. Con 5.000 sesiones al mes de los países que piden y 4 meses de dominio, prueba [Journey](https://www.journeymv.com/).
 
-Son cifras que los autores muestran en sus vídeos, según el resumen de NotebookLM:
+### Lo que no te puedo prometer
 
-| Web | Ingresos | Lo importante |
+Ni la aprobación, ni una fecha, ni una cantidad. El primer euro más probable viene de la gestoría, no de Google, y depende de que llames a gestorías y difundas la web.
+
+## 3. La web que ya está hecha
+
+- **5 calculadoras:** años atrasados, impuesto anual, alquiler, venta y compra en 15 comunidades.
+- **8 guías** en inglés, cada una con una sola pregunta y sus fuentes.
+- **Páginas de confianza:** quiénes somos y método, contacto, privacidad, condiciones y página de error propia.
+- **Calculadora para poner en otras webs**, sin anuncios.
+- **Alemán y holandés:** solo la calculadora anual. Salen cuando un nativo los revise. **El inglés puede salir ya.**
+- Funciona en móvil y ordenador, y no guarda lo que escribe el visitante.
+
+Qué se ha comprobado: 15 grupos de pruebas de cálculo, y las 26 páginas en tres tamaños de pantalla. Los tipos de compra coinciden con los totales que publica [Hacienda](https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf).
+
+**Falta que un profesional lo revise.** Yo he contrastado las normas, pero no soy asesor fiscal. Pídeselo a la gestoría con la que te asocies, con tres casos reales. Si acepta firmar, pon su nombre en `revisor_nombre`.
+
+## 4. Qué haces tú, paso a paso
+
+### Semana 1: publicar
+
+1. **Elige el nombre** y compra el dominio (unos 10-15 € al año, **supuesto**). Antes, búscalo en Google y en la [base de marcas de la OEPM](https://www.oepm.es/). «Casa210» es provisional. **No uses** «Agencia Tributaria», «AEAT» ni nada que parezca oficial.
+2. **Crea un correo** con ese dominio.
+3. **Dime que rellene `config.json`** o hazlo tú: nombre, dominio, titular, NIF, dirección y correo. Esos datos serán públicos en la página legal. No los subas a un repositorio público.
+4. **Lee todas las páginas.** Google [no admite anuncios en contenido automático sin revisión humana](https://support.google.com/publisherpolicies/answer/11190248). Cuando las aceptes, pon `"textos_leidos_por_titular": true`.
+5. **Publica:** `python3 construir.py --publicar` y sube la carpeta `publico` a [Cloudflare Pages](https://developers.cloudflare.com/pages/platform/limits/). Conecta el dominio y activa «Always Use HTTPS». No encontré una frase oficial que confirme que el plan gratis admite anuncios: compruébalo en sus condiciones.
+6. **Revisa:** `python3 auditar.py --web tudominio.com`.
+7. Da de alta la web en [Search Console](https://search.google.com/search-console) y [Bing Webmaster Tools](https://www.bing.com/webmasters), y envía `sitemap.xml`.
+
+### Semanas 1 a 3: cerrar una gestoría
+
+1. Haz una lista de 20 que atiendan en inglés en Alicante, Málaga, Murcia y Baleares.
+2. Llama a 5 al día. El guion está en [`captacion/gestorias.md`](captacion/gestorias.md).
+3. Firma un acuerdo de prueba de tres meses.
+4. Pon `socio_nombre` y `socio_url` en `config.json` y vuelve a publicar. La recomendación aparece sola, marcada como pagada.
+
+### Semanas 2 a 6: visitas y AdSense
+
+1. Sigue el plan semanal de [`TRAFICO.md`](TRAFICO.md).
+2. Pide AdSense cuando cumplas la lista de [`APROBACION.md`](APROBACION.md).
+
+### Calendario
+
+| Fecha | Qué pasa |
+|---|---|
+| Enero de 2027 | Web publicada, primeras llamadas |
+| Febrero | Gestoría firmada y AdSense solicitado |
+| **1 al 20 de abril** | Pico de alquiler, y abre el plazo del año 2026 |
+| Mayo a septiembre | Mejorar lo que Google ya enseña; alemán y holandés |
+| **Octubre a diciembre** | Previsible pico principal: el plazo acaba el 31 de diciembre |
+
+## 5. Costes
+
+| Concepto | Coste |
+|---|---|
+| Dominio | 10-15 € al año (**supuesto**) |
+| Alojamiento, Search Console, AdSense | 0 € |
+| Claude Pro | [20 $ al mes](https://claude.com/pricing) |
+| Revisión de un nativo alemán y otro holandés | Pide presupuesto; puede esperar |
+| Cursos, enlaces comprados, «aprobación garantizada» | **0 €. No los compres** |
+
+**Impuestos y autónomos:** antes de cobrar la primera comisión o activar anuncios, habla con una gestoría sobre alta, facturas e IVA. Que sea esporádico o habitual cambia la respuesta. La tarifa plana de 80 € al mes puede comerse los primeros ingresos.
+
+## 6. Cuándo seguir y cuándo parar
+
+Son umbrales míos (**supuestos**):
+
+| Fecha | Señal mala | Qué hacer |
 |---|---|---|
-| [Limpiar altavoces, AskRohit](https://www.youtube.com/watch?v=2s0bFgE3EJM) | 196 $ en 30 días | Con **2,2 millones de páginas vistas**, casi todas de India: unos **0,09 $ por 1.000** |
-| [Etiquetas de YouTube, Saddam Kassim](https://www.youtube.com/watch?v=yIHf-PAXk0g) | 44,29 $ en 7 días | Unas 890 impresiones al día y entre 6,55 y 6,84 $ por 1.000 |
+| Tras 20 llamadas | Ninguna gestoría acepta ni la prueba gratis | Cambia la oferta a cuota fija o clientes gratis el primer mes |
+| 90 días publicada | Menos de 300 visitas y nadie la enlaza | Cambia de canales, no hagas más páginas |
+| 31 de mayo de 2027 | Menos de 1.000 visitas al mes y ningún cliente | No inviertas más dinero; mantenla hasta diciembre |
+| 31 de diciembre de 2027 | Menos de 200 € al mes entre todo | Cierra, vende o cede la web a la gestoría |
 
-**La conclusión:** el país y el tema importan mucho más que la cantidad de visitas. Refuerza la elección de propietarios británicos, alemanes y holandeses. Los 6-7 $ encajan con el escenario prudente de abajo.
+## 7. Riesgos
 
-### Tamaño del público
+| Riesgo | Qué está hecho o qué hacer |
+|---|---|
+| Un dato fiscal erróneo | Fuentes, pruebas, fecha de revisión y aviso. Falta la revisión profesional |
+| AdSense la rechaza | La gestoría no depende de eso. Corrige y vuelve a pedirla |
+| Google responde sin dar el clic | Cálculo personal, enlaces de otras webs y grupos |
+| La gestoría no te dice los clientes que contrata | Enlace propio, resumen mensual y paso a cuota fija |
+| Cambia la ley | Revisión mensual (encargo 1) |
 
-- Los extranjeros compraron [51.630 viviendas en España en el primer semestre de 2026](https://realtyinvestor.eu/newsrin/extranjeros-compran-51630-viviendas-primer-semestre-2026-149-por-ciento-alicante-malaga.html). Incluye a quienes viven aquí, que no pagan este impuesto.
-- Una encuesta oficial inglesa contó unas 106.000 segundas viviendas en España de hogares de Inglaterra en 2022-23, según el resumen de búsqueda que consulté.
-- Google sugiere búsquedas como «cost of buying property in spain calculator» o «spanish non resident property tax calculator». Eso prueba que se buscan, **no cuántas veces**.
+## 8. Encargos para mí
 
-### Escenarios de anuncios (supuestos)
+> 1. Revisa si la Agencia Tributaria o el BOE han publicado algo nuevo sobre el modelo 210 desde la fecha de `revisado_en`, y si el Supremo ha resuelto el recurso 6741/2025. Solo fuentes oficiales. Enséñame los cambios antes de tocar nada.
 
-| Visitas al mes | Prudente: 5 € por 1.000 | Medio: 10 € por 1.000 | Techo: 16 € por 1.000 |
-|---:|---:|---:|---:|
-| 3.000 | 15 € | 30 € | 48 € |
-| 10.000 | 50 € | 100 € | 160 € |
-| 30.000 | 150 € | 300 € | 480 € |
-| 60.000 | 300 € | 600 € | 960 € |
+> 2. Te paso la exportación de Search Console. Dime las 5 páginas en puestos 8 a 20 con más impresiones, qué busca la gente y qué les falta.
 
-La última columna se parece al caso de Kloss, con otra red y público de EE. UU. No la uses para hacer planes.
+> 3. AdSense ha rechazado la web con este mensaje: «…». Compáralo con `APROBACION.md`, mira la web y dime qué corregir primero.
 
-**Con AdSense solo, esto es un complemento durante mucho tiempo.** Por eso importa la segunda vía.
+> 4. Esta es la revisión del nativo alemán. Aplícala a `textos/de.json` y dime si cambia algún dato.
 
-### Comisiones
-
-- [IberianTax](https://www.iberiantax.com/referral-program), que presenta el modelo 210, anuncia 10 € por cada persona recomendada que complete su primera declaración. Está pensado para clientes: hay que pedirles permiso para usarlo en una web.
-- [Wise](https://affiliatepicker.com/programs/wise/) paga alrededor de 10 £ por cliente nuevo que cumpla las condiciones, según directorios de afiliados. Confírmalo al solicitarlo.
-
-Si 3 de cada 1.000 visitas acabaran en una comisión de 10 € (**supuesto**), serían 30 € más por cada 1.000 visitas: más que los anuncios. Mejor aún es acordar un precio fijo por contacto con una gestoría que atienda en alemán u holandés.
-
-## 6. Cuánto cuesta
-
-| Concepto | Coste | ¿Obligatorio? |
-|---|---|---|
-| Dominio | Unos 10-15 € al año (supuesto) | Sí |
-| Claude Pro | [20 $ al mes](https://claude.com/pricing) | Sí, para mantenerla con Claude Code |
-| Alojamiento | [Cloudflare Pages tiene plan gratuito](https://developers.cloudflare.com/pages/platform/limits/); comprueba en sus condiciones que admite anuncios | Sí |
-| AdSense y Search Console | 0 € | Sí |
-| Revisión por un nativo alemán y otro holandés | Pide presupuesto | Muy recomendable |
-| Cursos, herramientas de SEO de pago, enlaces | 0 € | **No los compres** |
-
-El plan gratuito de Vercel no sirve: es solo para uso no comercial.
-
-**Autónomos:** no hay un ingreso mínimo que te libre siempre; lo que cuenta es la habitualidad, y [las fuentes no coinciden](https://www.iberley.es/noticias/alta-reta-cantidad-ingresos-obliga-pagar-autonomos-27155) sobre el papel del salario mínimo. La tarifa plana es de 80 € al mes y puede comerse los primeros ingresos. **Habla con una gestoría antes de activar los anuncios**, y pregúntale también por el alta censal, la factura a Google Irlanda y los modelos de IVA.
-
-## 7. Lo que ya está hecho
-
-En esta carpeta hay una primera versión que funciona:
-
-- Calculadora en inglés, alemán y holandés, con los años 2025, 2026 y 2027.
-- Comparación automática entre 2026 y 2027. Es su gancho principal.
-- Botón para guardar los plazos en el calendario.
-- Explicaciones, ejemplo, fuentes oficiales, página legal y privacidad.
-- Preparada para AdSense: solo hay que poner tu código de editor.
-
-No envía ni guarda lo que escribe el visitante. No cubre alquiler, venta, País Vasco ni Navarra.
+## Comandos
 
 ```
 python3 construir.py              # vista previa; Google no la indexa
 python3 construir.py --publicar   # versión final; avisa si falta algo
+python3 auditar.py                # revisa la web antes de pedir AdSense
 node --test tests/motor.test.js   # comprueba los cálculos
+python3 -m http.server -d publico # verla en http://localhost:8000
 ```
-
-Para verla: `python3 -m http.server -d publico` y abre `http://localhost:8000`.
-
-## 8. Paso a paso
-
-### Semana 1: preparar
-
-1. Elige nombre y compra el dominio. «Casa210» es provisional: no he comprobado si está libre ni si es una marca.
-2. Rellena `config.json` con tus datos. La página legal los muestra en público.
-3. Pide a una gestoría que revise la calculadora con tres casos reales.
-4. Pide a un alemán y a un holandés que revisen sus textos. Yo los he escrito, pero no los ha leído un nativo. Después añade `"de"` y `"nl"` a `idiomas_revisados_por_nativo`.
-
-### Semana 2: publicar
-
-1. Ejecuta `python3 construir.py --publicar` y sube la carpeta `publico`.
-2. Da de alta la web en Google Search Console y en Bing Webmaster Tools, y envía `sitemap.xml`.
-3. **No pidas AdSense todavía.** Una web con una sola herramienta puede ser rechazada por contenido escaso.
-
-### Semanas 3 a 8: hacerla útil de verdad
-
-Añade una herramienta cada semana o dos, siempre con fuente oficial:
-
-1. Coste total de comprar casa por región. Los impuestos cambian mucho y las webs se contradicen.
-2. Coste anual de mantener la casa: impuesto, IBI, comunidad, seguro.
-3. Ayuda para leer el recibo del IBI y encontrar el valor catastral.
-4. Impuestos al vender.
-5. Alquiler: qué se declara en abril y qué gastos cuentan.
-
-Entre 8 y 12 páginas buenas por idioma bastan para empezar. Nada de una página por pueblo si solo cambia el nombre.
-
-### Semanas 6 a 10: pedir AdSense
-
-AdSense es el **puente**, no la meta. Úsalo con pocos anuncios hasta llegar a los requisitos de Journey y entonces compara. Kloss prefirió esperar sin anuncios por miedo a frenar el crecimiento; es su opinión, no un dato probado.
-
-1. Comprueba que hay varias herramientas, explicaciones propias, contacto y privacidad.
-2. Solicita AdSense. Desde ahora hay que [verificar la identidad antes de que salgan anuncios](https://support.google.com/adsense/answer/1709871?hl=es).
-3. Pon tu código en `adsense_editor` y vuelve a publicar. Eso añade el código a la cabecera y crea `ads.txt`. Después pulsa **Solicitar revisión** en AdSense; sin ese paso nadie la revisa.
-4. Activa el mensaje de consentimiento en AdSense, en «Privacidad y mensajes». Es [obligatorio usar una plataforma certificada](https://support.google.com/adsense/answer/13554116?hl=es) para anuncios personalizados en Europa.
-5. Desactiva los anuncios automáticos y crea un solo bloque de display. Copia sus 10 cifras en `adsense_bloque`. La web ya le reserva sitio debajo de la calculadora, lejos del botón.
-
-Ningún vídeo demuestra qué hace que AdSense apruebe una web. Las páginas legales, el código y `ads.txt` son requisitos técnicos, no una garantía. Uno habla de 24 a 72 horas de espera: es el tiempo de revisión, no lo que tardas en ganar dinero.
-
-Google paga a partir de **70 €** acumulados. **Nunca pulses tus anuncios ni pidas a nadie que lo haga.**
-
-### Desde el primer mes: conseguir visitas sin depender de Google
-
-1. **Inmobiliarias y gestorías de la costa.** Ofréceles la calculadora gratis para sus clientes extranjeros. Si la insertan en su web, el enlace debe llevar `nofollow`: Google considera [spam los enlaces forzados en widgets](https://developers.google.com/search/blog/2016/09/a-reminder-about-widget-links).
-2. **Grupos y foros de propietarios** británicos, alemanes y holandeses. Responde dudas y enlaza solo cuando ayude y las normas lo permitan.
-3. **Medios locales para extranjeros.** Ofréceles una tabla: «quién paga más y quién menos con la escala de 2027».
-4. **Aviso por correo** en abril y en noviembre. Pide consentimiento.
-
-## 9. Calendario realista
-
-| Fecha | Objetivo |
-|---|---|
-| Enero de 2027 | Web publicada y revisada |
-| Febrero y marzo | 4 o 5 herramientas y primeros acuerdos con inmobiliarias |
-| Abril | Primer pico: abre el plazo del año 2026 y se declara el alquiler |
-| Mayo a septiembre | Mejorar lo que Google ya enseña; pedir una red mejor si cumples |
-| **Octubre a diciembre** | **Pico principal:** el plazo acaba el 31 de diciembre |
-
-Journey pide [5.000 sesiones al mes de sus países y un dominio de 4 meses](https://www.journeymv.com/).
-
-## 10. Cuándo seguir y cuándo parar
-
-Son umbrales míos (**supuestos**), para que no gastes un año sin señales:
-
-- **A los 90 días:** si Search Console no muestra ninguna página entre los 30 primeros puestos y ninguna inmobiliaria la usa, cambia de forma de difusión antes de crear más páginas.
-- **El 31 de mayo de 2027:** menos de 1.000 visitas al mes tras el pico de abril significa que no hay que invertir más dinero. Mantén la web hasta diciembre.
-- **El 31 de diciembre de 2027:** menos de 5.000 visitas al mes en el último trimestre significa cerrar o vender. Más de 15.000 significa añadir francés y sueco, y ofrecer la calculadora de pago a inmobiliarias y gestorías.
-
-## 11. Riesgos
-
-| Riesgo | Qué hacer |
-|---|---|
-| Google cambia y pierdes visitas | Pocas páginas útiles, correo propio e inmobiliarias |
-| Google responde con IA sin dar el clic. [Un experimento midió un 39,8 % menos de clics](https://ppc.land/researchers-find-google-ai-overviews-cut-publisher-clicks-39-8/) cuando aparece ese resumen | Herramientas con resultado personal, comparación y calendario |
-| Un dato fiscal erróneo | Fuente oficial, fecha de revisión, pruebas y gestoría |
-| AdSense rechaza la web | Mejorar el contenido y volver a pedirlo; mientras, comisiones |
-| Las gestorías online copian la idea | Ser neutral y cubrir todo el coste de la casa, no solo el impuesto |
-
-## 12. Encargos para Claude
-
-Copia y pega, de uno en uno:
-
-> Revisa si la Agencia Tributaria o el BOE han publicado algo nuevo sobre el modelo 210 desde la fecha de `revisado_en`. Usa solo fuentes oficiales. Enséñame los cambios antes de tocar la calculadora.
-
-> Crea la calculadora del coste de comprar casa para la Comunitat Valenciana, Andalucía, Murcia, Baleares, Cataluña y Canarias. Saca cada tipo de la norma autonómica vigente, enlázala y escribe pruebas. Si un dato no se confirma, no lo publiques.
-
-> Lee las directrices oficiales de Google sobre contenido útil y SEO técnico. Conviértelas en una lista de control y revisa con ella cada página antes de publicarla. Dime qué falla en cada una.
-
-> Te paso la exportación de Search Console. Dime las 5 páginas en puestos 8 a 20 con más impresiones, qué busca la gente y qué le falta a cada una. No crees páginas nuevas si puedes mejorar una existente.
-
-## 13. Los vídeos y el cuaderno
-
-El cuaderno de NotebookLM se llama **«Ganar dinero con Claude + Google AdSense (2026)»**. Los vídeos incluidos:
-
-| Vídeo | Para qué sirve |
-|---|---|
-| [How I Built a $1,000/Month AI Tax Calculator](https://www.youtube.com/watch?v=_PHj1XCFy4k) | **Empieza por este.** Es el caso real |
-| [The Best Strategy for Programmatic SEO in 2026](https://www.youtube.com/watch?v=AMp_qXTWG50) | Crear páginas a partir de datos |
-| [I Tried Programmatic SEO for 30 Days](https://www.youtube.com/watch?v=mo2PAx4cPBU) | Pasó de 0 a unos 200 clics diarios en 30 días, con **0 $** de ingresos |
-| [Claude Built this AI Tool and Monetize with Google Adsense](https://www.youtube.com/watch?v=yIHf-PAXk0g) | Proceso básico |
-| [My Tool Website Earning](https://www.youtube.com/watch?v=2s0bFgE3EJM) | Proceso básico con AdSense |
-| [The SIMPLEST Way To Make Money Online With Claude AI](https://www.youtube.com/watch?v=JrFZ_ky7AzE) | Míralo con cautela; NotebookLM no lo incluyó en su análisis |
-| [Gana dinero con Google Adsense en menos de 24h](https://www.youtube.com/watch?v=hJIXEzLh3wQ) | En español. Es de Opennemas y explica bien cómo conectar AdSense y el consentimiento |
-
-**Límite:** no he visto los vídeos. Del de Kloss uso el resumen de NotebookLM que me pasaste. De los otros, también, salvo «The SIMPLEST Way», que quedó fuera de su respuesta.
-
-**Consejos de los vídeos que no recomiendo:**
-
-- **Miles de páginas de golpe** y comparativas «A contra B» en serie. Es lo que más cayó en la web de Kloss. Nadie ha confirmado que fuera una penalización: su autor culpa a una actualización general de Google.
-- **Conseguir enlaces de webs con «mucha autoridad» comprándolos.** Google lo considera spam.
-- **Diseño de tres columnas con anuncios a los lados.** En el móvil no cabe.
-- **Una herramienta que llama a la IA en cada uso.** Cada visita te cuesta dinero. Esta calculadora funciona sin eso.
-- **Copiar una web que funciona cambiándole el diseño.**
