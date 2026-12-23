@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Archivo;src:url(../web/archivo.woff2);font-weight:100 900;font-stretch:62% 125%}body{margin:0}canvas{display:block}</style><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const C={amarillo:'#ffc917',rojo:'#d9242e',azul:'#1463c4',verde:'#13864a',blanco:'#ffffff',tinta:'#14162b'},c=document.getElementById('c'),x=c.getContext('2d');
+const suave=t=>t<=0?0:t>=1?1:1-Math.pow(1-t,3),rebote=t=>t<=0?0:t>=1?1:1+2.3*Math.pow(t-1,3)+1.3*Math.pow(t-1,2);
+const letra=(p,ancho=100,peso=800)=>{x.font=`${peso} ${p}px Archivo`;x.fontStretch=ancho>110?'expanded':ancho<90?'condensed':'normal'};
+function lineas(s,w){const o=[];for(const par of s.split('\n')){let l='';for(const p of par.split(' ')){const n=l?l+' '+p:p;if(x.measureText(n).width>w&&l){o.push(l);l=p}else l=n}o.push(l)}return o}
+function ajusta(s,w,h,max,min,ancho,peso){for(let p=max;;p-=4){letra(p,ancho,peso);const l=lineas(s,w);if((l.length*p*1.02<=h&&l.every(q=>x.measureText(q).width<=w))||p<=min)return[p,l]}}
+function ficha(cx,cy,r,col,borde){x.save();x.translate(cx,cy);x.fillStyle=col;x.strokeStyle=borde;x.lineWidth=r*.13;x.lineJoin='round';x.beginPath();x.moveTo(-r*.72,r);x.quadraticCurveTo(-r*.72,r*.62,-r*.45,r*.5);x.quadraticCurveTo(-r*.16,r*.1,-r*.2,-r*.2);x.arc(0,-r*.52,r*.42,2.2,.94);x.quadraticCurveTo(r*.16,r*.1,r*.45,r*.5);x.quadraticCurveTo(r*.72,r*.62,r*.72,r);x.closePath();x.fill();x.stroke();x.restore()}
+const mezcla=(a,b,t)=>{const h=s=>[1,3,5].map(i=>parseInt(s.slice(i,i+2),16)),A=h(a),B=h(b);return'#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('')};
+const color=(e,i)=>{let n=0;for(const[k,col]of e.grupos||[]){n+=k;if(i<n)return C[col]}return C.blanco};
+let G;window.prepara=async g=>{G=g;await Promise.all(['800 90px Archivo','900 90px Archivo','600 40px Archivo'].map(f=>document.fonts.load(f)))};
+window.pinta=t=>{let k=G.escenas.findIndex(e=>t<e.fin);if(k<0)k=G.escenas.length-1;const e=G.escenas[k],a=G.escenas[k-1],u=t-e.ini,F=C[G.fondo],osc=G.fondo!='amarillo',T=osc?C.blanco:C.tinta;
+x.fillStyle=F;x.fillRect(0,0,1080,1920);x.textBaseline='alphabetic';x.textAlign='left';
+const X=80,W=900;
+// titulo (el primero ya está completo en el fotograma 0)
+const v=k?suave(u/.28):1;x.globalAlpha=v;x.fillStyle=T;const dy=(1-v)*36;
+if(e.cifra){let[p,l]=ajusta(e.cifra,W,200,210,90,100,900);letra(p,100,900);l.forEach((s,i)=>x.fillText(s,X,190+p*.78+i*p+dy));const y=190+p*.78+(l.length-1)*p;let[q,m]=ajusta(e.titulo,W,575-y,72,40,100,800);letra(q);m.forEach((s,i)=>x.fillText(s,X,y+q*1.25+i*q*1.05+dy))}
+else{let[p,l]=ajusta(e.titulo,W,400,124,56,100,900);letra(p,100,900);l.forEach((s,i)=>x.fillText(s,X,190+p*.8+i*p*1.02+dy))}
+x.globalAlpha=1;
+if(e.barras){const m=Math.max(...e.barras.map(b=>b[1])),alto=Math.min(165,680/e.barras.length);e.barras.forEach(([n,val,col],i)=>{const g=suave((u-.15-i*(e.paso||.12))/.5),y=650+i*alto;if(g<=0)return;x.globalAlpha=Math.min(1,g*2);letra(44,100,800);x.fillStyle=T;x.textAlign='left';x.fillText(n,X,y+alto*.56);x.fillStyle=C[col];const w=(val/m)*420*g;x.fillRect(X+330,y+alto*.16,w,alto*.62);x.fillStyle=T;x.fillText(Math.round(val*g)+' %',X+345+w,y+alto*.56);x.globalAlpha=1})}
+else{const nc=10,dx=89,dyy=75,r=32;for(let i=0;i<100;i++){const f=Math.floor(i/nc),q=i%nc,ret=.05+i*.006,s=suave((u-ret)/.25),B=color(e,i),A=a&&!a.barras?color(a,i):B,cam=A!=B;const salto=cam&&u>ret&&u<ret+.4?Math.sin((u-ret)/.4*Math.PI)*26:0;const cx=X+48+q*dx,cy=682+f*dyy-salto;const col=cam?mezcla(A,B,s):B;ficha(cx,cy,r,col,C.tinta);if(e.tu===i&&Math.floor(u*2.4)%2==0){x.strokeStyle=T;x.lineWidth=8;x.beginPath();x.arc(cx,cy,48,0,7);x.stroke()}}}
+// subtítulos
+const sub=(e.subs||[]).find(s=>t>=s.ini&&t<s.fin);if(sub){letra(54,100,800);const l=lineas(sub.t,W-60),h=l.length*62+40,y=1416;const w=Math.max(...l.map(s=>x.measureText(s).width))+56;x.fillStyle=osc?C.blanco:C.tinta;x.fillRect(X,y,w,h);x.fillStyle=osc?C.tinta:C.blanco;l.forEach((s,i)=>x.fillText(s,X+28,y+66+i*62))}
+letra(28,100,600);x.fillStyle=T;lineas(e.fuente||G.fuente,W).forEach((s,i)=>x.fillText(s,X,1606+i*36));
+};
+window.lote=(a,b,fps)=>{const o=[];for(let i=a;i<b;i++){pinta(i/fps);o.push(c.toDataURL('image/jpeg',.93).slice(23))}return o};
+</script>

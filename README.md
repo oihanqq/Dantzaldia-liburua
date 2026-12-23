@@ -20,3 +20,7 @@ Plan completo, web terminada y material de venta. Empieza por [`adsense-sistema/
 | `APROBACION.md` | Cómo pedir AdSense y qué hacer si la rechazan |
 | `TRAFICO.md` | Cómo conseguir visitas, semana a semana |
 | `captacion/` | Guiones, correos y acuerdo con la gestoría |
+
+## Máquina de reels
+
+Vídeos cortos con datos del INE que llevan a una calculadora. Empieza por [`maquina-reels/PLAN.md`](maquina-reels/PLAN.md).

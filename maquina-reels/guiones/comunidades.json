@@ -1,0 +1,6 @@
+{"fondo":"verde","fuente":"Fuente: INE. Asalariados que ganan 2.818,7 € brutos al mes o más, 2025","escenas":[
+{"titulo":"¿Dónde hay más sueldos altos en España? No es Madrid","grupos":[[100,"blanco"]],"voz":"¿En qué comunidad hay más sueldos altos? Pista: no es Madrid."},
+{"titulo":"30 de cada 100 ganan más de 2.818 €","grupos":[[70,"blanco"],[30,"amarillo"]],"voz":"En España, treinta de cada cien asalariados ganan más de dos mil ochocientos euros brutos.","sub":"En España, 30 de cada 100 ganan más de 2.800 € brutos."},
+{"titulo":"Por abajo","barras":[["Canarias",20.8,"blanco"],["Extremadura",21.0,"blanco"],["C.-La Mancha",21.9,"blanco"],["Murcia",22.3,"blanco"]],"paso":0.35,"voz":"Por abajo, Canarias, Extremadura, Castilla La Mancha y Murcia. Unos veinte de cada cien."},
+{"titulo":"Por arriba","barras":[["Cataluña",35.0,"blanco"],["Madrid",35.7,"blanco"],["Navarra",41.6,"blanco"],["País Vasco",46.4,"amarillo"]],"paso":0.55,"voz":"Por arriba, Cataluña, Madrid, Navarra y, en primer lugar, el País Vasco. Casi la mitad."},
+{"titulo":"¿Y en tu comunidad, tú dónde estás?","grupos":[[100,"blanco"]],"tu":57,"voz":"¿Y tú, en qué puesto estás dentro de la tuya? Míralo gratis, enlace en el perfil."}]}

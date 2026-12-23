@@ -1,0 +1,7 @@
+{"fondo":"amarillo","fuente":"Fuente: INE, salario bruto mensual en 12 pagas, 2025","escenas":[
+{"titulo":"100 trabajadores en fila.\n¿Dónde estás tú?","grupos":[[100,"blanco"]],"tu":44,"voz":"Imagina a cien trabajadores de España en fila, del que menos cobra al que más. ¿Dónde estás tú?"},
+{"cifra":"1.083 €","titulo":"Los 10 primeros no llegan","grupos":[[10,"rojo"],[90,"blanco"]],"voz":"Los diez primeros no llegan a mil ochenta y tres euros brutos al mes.","sub":"Los diez primeros no llegan a 1.083 € brutos al mes."},
+{"cifra":"2.092 €","titulo":"Justo la mitad de la fila","grupos":[[50,"azul"],[50,"blanco"]],"voz":"Si cobras dos mil noventa y dos, estás justo en la mitad.","sub":"Si cobras 2.092 €, estás justo en la mitad."},
+{"cifra":"2.497 €","titulo":"El sueldo medio. Más de la mitad cobra menos","grupos":[[60,"azul"],[40,"blanco"]],"voz":"¿Y el sueldo medio que sale en las noticias? Más de la mitad cobra menos que eso.","sub":"¿Y el sueldo medio de las noticias? Más de la mitad cobra menos."},
+{"cifra":"4.306 €","titulo":"Aquí empiezan los 10 últimos","grupos":[[90,"blanco"],[10,"verde"]],"voz":"Y para entrar en los diez últimos hacen falta cuatro mil trescientos seis.","sub":"Para entrar en los diez últimos hacen falta 4.306 €."},
+{"titulo":"¿Cuál es tu puesto?","grupos":[[100,"blanco"]],"tu":62,"voz":"Pon tu sueldo y mira qué puesto tienes en tu comunidad. Es gratis, enlace en el perfil.","sub":"Mira tu puesto en tu comunidad. Gratis, enlace en el perfil."}]}

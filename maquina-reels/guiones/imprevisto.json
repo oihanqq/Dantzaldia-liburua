@@ -1,0 +1,6 @@
+{"fondo":"azul","fuente":"Fuente: INE, Encuesta de Condiciones de Vida, 2025","escenas":[
+{"titulo":"Se te rompe la lavadora. ¿Puedes pagarla?","grupos":[[100,"blanco"]],"voz":"Se te rompe la lavadora. ¿Puedes pagar otra sin pedir dinero?"},
+{"cifra":"36 de 100","titulo":"no pueden con un gasto imprevisto","grupos":[[36,"rojo"],[64,"blanco"]],"voz":"En España, treinta y seis de cada cien personas no pueden afrontar un gasto imprevisto.","sub":"En España, 36 de cada 100 no pueden afrontar un gasto imprevisto."},
+{"cifra":"32 de 100","titulo":"no pueden irse una semana de vacaciones","grupos":[[32,"amarillo"],[68,"blanco"]],"voz":"Treinta y dos no se pueden permitir ni una semana de vacaciones fuera de casa.","sub":"32 no se pueden permitir una semana de vacaciones fuera."},
+{"cifra":"8 o 9 de 100","titulo":"llegan a fin de mes con mucha dificultad","grupos":[[8,"rojo"],[92,"blanco"]],"voz":"Y ocho o nueve llegan a fin de mes con mucha dificultad."},
+{"titulo":"¿Y tú? Mira en qué puesto está tu sueldo","grupos":[[100,"blanco"]],"tu":35,"voz":"¿Y tú, cómo estás comparado con el resto? Míralo gratis, enlace en el perfil."}]}
