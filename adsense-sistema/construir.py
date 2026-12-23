@@ -22,7 +22,8 @@ form,.res{background:var(--f);border:1px solid var(--l);border-radius:10px;paddi
 input:not([type=checkbox]),select{width:100%;min-height:46px;font:inherit;padding:8px 10px;border:1px solid #857b6b;border-radius:6px;background:#fff}
 small{display:block;color:#4d5a63}button{font:inherit;font-weight:700;min-height:48px;padding:10px 22px;border:0;border-radius:6px;background:var(--a);color:#fff;cursor:pointer}
 button.sec{background:var(--t)}:focus-visible{outline:3px solid #1a73e8;outline-offset:2px}.error{color:#a31515;font-weight:600}.total{font-size:1.9rem;font-weight:700;color:var(--t);margin:0}
-.res h2{margin-top:0}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--l)}.nota,footer{font-size:.92rem;color:#4d5a63}"""
+.res h2{margin-top:0}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--l)}.anuncio{margin:40px 0;min-height:310px}.anuncio small{text-align:center}.anuncio ins{display:block;min-height:280px}
+.nota,footer{font-size:.92rem;color:#4d5a63}"""
 
 APP = """(function(){"use strict";
 var T=JSON.parse(document.getElementById("textos").textContent),f=document.getElementById("calc"),r=document.getElementById("res"),M=window.Motor210;
@@ -54,6 +55,8 @@ def pendientes(cfg):
         faltan.append("dominio (sin https:// ni barras)")
     if cfg["adsense_editor"] and not re.fullmatch(r"pub-\d{16}", cfg["adsense_editor"]):
         faltan.append("adsense_editor (formato pub-1234567890123456)")
+    if cfg["adsense_bloque"] and not (cfg["adsense_editor"] and re.fullmatch(r"\d{10}", cfg["adsense_bloque"])):
+        faltan.append("adsense_bloque (10 cifras, y necesita adsense_editor)")
     faltan += [f"revisión nativa de '{i}'" for i in ("de", "nl") if i not in cfg["idiomas_revisados_por_nativo"]]
     return faltan
 
@@ -91,6 +94,10 @@ def pagina(cfg, textos, cod, legal, publicar):
         cuerpo += campo("cuota", numero("cuota", 'min="0" max="100" value="100"', "a"), "a_cuota")
         cuerpo += campo("otros", numero("otros", 'min="0" value="0"', "a"), "a_otros")
         cuerpo += f'<button>{e(t["boton"])}</button></form><section class="res" id="res" aria-live="polite" hidden></section>'
+        if ads and cfg["adsense_bloque"]:
+            cuerpo += (f'<aside class="anuncio"><small>{e(t["anuncio"])}</small><ins class="adsbygoogle" data-ad-client="ca-{cfg["adsense_editor"]}" '
+                       f'data-ad-slot="{cfg["adsense_bloque"]}" data-ad-format="rectangle" data-full-width-responsive="false"></ins>'
+                       '<script>(adsbygoogle=window.adsbygoogle||[]).push({})</script></aside>')
         cuerpo += "".join(f"<section><h2>{e(h)}</h2>{c}</section>" for h, c in t["secciones"])
         js = json.dumps({k: t[k] for k in CLAVES_JS}, ensure_ascii=False).replace("<", "\\u003c")
         guion = f'<script type="application/json" id="textos">{js}</script><script src="/motor.js"></script><script src="/app.js"></script>'

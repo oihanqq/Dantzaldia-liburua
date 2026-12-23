@@ -10,7 +10,7 @@
 "f_rev":"Were cadastral values in the municipality collectively revised since 1 January 2012?","o_si":"Yes (1.1%)","o_nor":"No (2%)","o_nose":"I don't know: show both",
 "f_dias":"Days owned and not rented out in the year","f_cuota":"Your share of ownership (%)","a_cuota":"A couple owning half each: enter 50 and do it once per person.",
 "f_otros":"Your share of the cadastral value of other own-use properties in Spain (€)","a_otros":"Only matters from 2027, when the values are added together.",
-"boton":"Calculate","r_titulo":"Your estimate","r_renta":"Notional income","r_impuesto":"Tax for you","r_plazo":"Filing window","r_comp":"Same home, tax year 2026 → 2027","r_entre":"to","r_cal":"Save the dates to my calendar","evento":"Modelo 210 Spain, tax year",
+"anuncio":"Advertisement","boton":"Calculate","r_titulo":"Your estimate","r_renta":"Notional income","r_impuesto":"Tax for you","r_plazo":"Filing window","r_comp":"Same home, tax year 2026 → 2027","r_entre":"to","r_cal":"Save the dates to my calendar","evento":"Modelo 210 Spain, tax year",
 "r_aviso2027":"For 2027 this includes all the properties you entered. How the tax office will apply the scale on the form for non-residents has not been fully explained yet, so treat it as an early estimate.",
 "e_valor":"Enter an amount above 0.","e_dias":"Enter between 1 and 365 days.","e_cuota":"Enter a share between 0 and 100.","e_otros":"Enter 0 or more.",
 "secciones":[

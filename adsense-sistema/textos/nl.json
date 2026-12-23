@@ -10,7 +10,7 @@
 "f_rev":"Zijn de kadastrale waarden in de gemeente sinds 1 januari 2012 algemeen herzien?","o_si":"Ja (1,1%)","o_nor":"Nee (2%)","o_nose":"Weet ik niet: toon beide",
 "f_dias":"Dagen in bezit en niet verhuurd in het jaar","f_cuota":"Uw eigendomsaandeel (%)","a_cuota":"Een stel met ieder de helft: vul 50 in en bereken het per persoon.",
 "f_otros":"Uw aandeel in de kadastrale waarde van andere niet-verhuurde woningen in Spanje (€)","a_otros":"Telt pas mee vanaf 2027, als de waarden worden opgeteld.",
-"boton":"Berekenen","r_titulo":"Uw schatting","r_renta":"Fictief inkomen","r_impuesto":"Belasting voor u","r_plazo":"Aangifteperiode","r_comp":"Zelfde huis, belastingjaar 2026 → 2027","r_entre":"tot","r_cal":"Bewaar de data in mijn agenda","evento":"Modelo 210 Spanje, belastingjaar",
+"anuncio":"Advertentie","boton":"Berekenen","r_titulo":"Uw schatting","r_renta":"Fictief inkomen","r_impuesto":"Belasting voor u","r_plazo":"Aangifteperiode","r_comp":"Zelfde huis, belastingjaar 2026 → 2027","r_entre":"tot","r_cal":"Bewaar de data in mijn agenda","evento":"Modelo 210 Spanje, belastingjaar",
 "r_aviso2027":"Voor 2027 zijn alle ingevulde woningen meegeteld. Hoe de belastingdienst de schijven in het formulier voor niet-residenten toepast, is nog niet volledig uitgelegd. Zie dit dus als een vroege schatting.",
 "e_valor":"Vul een bedrag boven 0 in.","e_dias":"Vul 1 tot 365 dagen in.","e_cuota":"Vul een aandeel tussen 0 en 100 in.","e_otros":"Vul 0 of meer in.",
 "secciones":[

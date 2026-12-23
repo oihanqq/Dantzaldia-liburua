@@ -82,6 +82,17 @@ Fuentes: [plazos, Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede
 
 ## 5. Cuánto se puede ganar
 
+### Lo que enseñan otros paneles de AdSense
+
+Son cifras que los autores muestran en sus vídeos, según el resumen de NotebookLM:
+
+| Web | Ingresos | Lo importante |
+|---|---|---|
+| [Limpiar altavoces, AskRohit](https://www.youtube.com/watch?v=2s0bFgE3EJM) | 196 $ en 30 días | Con **2,2 millones de páginas vistas**, casi todas de India: unos **0,09 $ por 1.000** |
+| [Etiquetas de YouTube, Saddam Kassim](https://www.youtube.com/watch?v=yIHf-PAXk0g) | 44,29 $ en 7 días | Unas 890 impresiones al día y entre 6,55 y 6,84 $ por 1.000 |
+
+**La conclusión:** el país y el tema importan mucho más que la cantidad de visitas. Refuerza la elección de propietarios británicos, alemanes y holandeses. Los 6-7 $ encajan con el escenario prudente de abajo.
+
 ### Tamaño del público
 
 - Los extranjeros compraron [51.630 viviendas en España en el primer semestre de 2026](https://realtyinvestor.eu/newsrin/extranjeros-compran-51630-viviendas-primer-semestre-2026-149-por-ciento-alicante-malaga.html). Incluye a quienes viven aquí, que no pagan este impuesto.
@@ -176,9 +187,11 @@ AdSense es el **puente**, no la meta. Úsalo con pocos anuncios hasta llegar a l
 
 1. Comprueba que hay varias herramientas, explicaciones propias, contacto y privacidad.
 2. Solicita AdSense. Desde ahora hay que [verificar la identidad antes de que salgan anuncios](https://support.google.com/adsense/answer/1709871?hl=es).
-3. Pon tu código en `adsense_editor` y vuelve a publicar.
+3. Pon tu código en `adsense_editor` y vuelve a publicar. Eso añade el código a la cabecera y crea `ads.txt`. Después pulsa **Solicitar revisión** en AdSense; sin ese paso nadie la revisa.
 4. Activa el mensaje de consentimiento en AdSense, en «Privacidad y mensajes». Es [obligatorio usar una plataforma certificada](https://support.google.com/adsense/answer/13554116?hl=es) para anuncios personalizados en Europa.
-5. Empieza con pocos anuncios y nunca pegados al botón de calcular.
+5. Desactiva los anuncios automáticos y crea un solo bloque de display. Copia sus 10 cifras en `adsense_bloque`. La web ya le reserva sitio debajo de la calculadora, lejos del botón.
+
+Ningún vídeo demuestra qué hace que AdSense apruebe una web. Las páginas legales, el código y `ads.txt` son requisitos técnicos, no una garantía. Uno habla de 24 a 72 horas de espera: es el tiempo de revisión, no lo que tardas en ganar dinero.
 
 Google paga a partir de **70 €** acumulados. **Nunca pulses tus anuncios ni pidas a nadie que lo haga.**
 
@@ -239,10 +252,18 @@ El cuaderno de NotebookLM se llama **«Ganar dinero con Claude + Google AdSense 
 |---|---|
 | [How I Built a $1,000/Month AI Tax Calculator](https://www.youtube.com/watch?v=_PHj1XCFy4k) | **Empieza por este.** Es el caso real |
 | [The Best Strategy for Programmatic SEO in 2026](https://www.youtube.com/watch?v=AMp_qXTWG50) | Crear páginas a partir de datos |
-| [I Tried Programmatic SEO for 30 Days](https://www.youtube.com/watch?v=mo2PAx4cPBU) | Un experimento de 30 días |
+| [I Tried Programmatic SEO for 30 Days](https://www.youtube.com/watch?v=mo2PAx4cPBU) | Pasó de 0 a unos 200 clics diarios en 30 días, con **0 $** de ingresos |
 | [Claude Built this AI Tool and Monetize with Google Adsense](https://www.youtube.com/watch?v=yIHf-PAXk0g) | Proceso básico |
 | [My Tool Website Earning](https://www.youtube.com/watch?v=2s0bFgE3EJM) | Proceso básico con AdSense |
-| [The SIMPLEST Way To Make Money Online With Claude AI](https://www.youtube.com/watch?v=JrFZ_ky7AzE) | Míralo con cautela |
-| [Gana dinero con Google Adsense en menos de 24h](https://www.youtube.com/watch?v=hJIXEzLh3wQ) | En español; desconfía del plazo del título |
+| [The SIMPLEST Way To Make Money Online With Claude AI](https://www.youtube.com/watch?v=JrFZ_ky7AzE) | Míralo con cautela; NotebookLM no lo incluyó en su análisis |
+| [Gana dinero con Google Adsense en menos de 24h](https://www.youtube.com/watch?v=hJIXEzLh3wQ) | En español. Es de Opennemas y explica bien cómo conectar AdSense y el consentimiento |
 
-**Límite:** no he visto los vídeos. Del de Kloss uso el resumen de NotebookLM que me pasaste. Los otros seis están elegidos por título y descripción, y sus consejos aún no están en esta guía.
+**Límite:** no he visto los vídeos. Del de Kloss uso el resumen de NotebookLM que me pasaste. De los otros, también, salvo «The SIMPLEST Way», que quedó fuera de su respuesta.
+
+**Consejos de los vídeos que no recomiendo:**
+
+- **Miles de páginas de golpe** y comparativas «A contra B» en serie. Es lo que más cayó en la web de Kloss. Nadie ha confirmado que fuera una penalización: su autor culpa a una actualización general de Google.
+- **Conseguir enlaces de webs con «mucha autoridad» comprándolos.** Google lo considera spam.
+- **Diseño de tres columnas con anuncios a los lados.** En el móvil no cabe.
+- **Una herramienta que llama a la IA en cada uso.** Cada visita te cuesta dinero. Esta calculadora funciona sin eso.
+- **Copiar una web que funciona cambiándole el diseño.**
