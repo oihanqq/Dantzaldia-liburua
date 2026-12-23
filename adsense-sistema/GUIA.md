@@ -23,14 +23,30 @@ CountryTaxCalc.com es de Daniel Kloss, que no sabía programar y la hizo con Cla
 | Dato | Cifra | Fuente |
 |---|---|---|
 | Ingresos | 1.000 $ en 30 días (los declara él) | [Niche Site Growth, sept. 2026](https://nichesitegrowth.beehiiv.com/p/new-post-8a6c) |
+| Red de anuncios | Raptive, desde 25.000 páginas vistas al mes. **No usó AdSense** | Vídeo |
+| Ingresos por anuncios en total | Unos 4.500 $ en sus primeros 3 a 5 meses con anuncios | Vídeo |
+| Ingreso por 1.000 | Unos 15 $, con más del 50 % del público en EE. UU. | Vídeo |
+| Páginas | Más de 2.000 en Google | Vídeo |
 | Arranque | Casi cero visitas durante meses; despegó entre abril y junio de 2026 | [Página del autor](https://www.bevizio.com/skills) |
 | Visitas | 2.070 al día en otoño de 2026 | [Página del autor](https://www.bevizio.com/skills) |
 | Caída | En noviembre los clics de Google bajaron a cerca de la mitad | [Página del autor](https://www.bevizio.com/skills) |
 | Dónde se cayó | Sobre todo en unas 1.000 páginas «país X contra país Y» | [Análisis de 8 casos](https://usereach.ai/blog/scaled-content-abuse) |
 
-Eso equivale a unos **16 $ por cada 1.000 visitas**. Es un cálculo aproximado: los ingresos y las visitas son de meses distintos.
+«Vídeo» es [la entrevista a Kloss](https://www.youtube.com/watch?v=_PHj1XCFy4k), según el resumen que hizo NotebookLM el 23 de diciembre de 2026. La entrevista no menciona la caída de noviembre.
 
-**Qué copiar:** datos oficiales, revisión de cada cifra y mejora de las páginas que Google ya muestra en los puestos 8 a 20.
+**Cuidado con los 15 $:** son de otra red y de un público sobre todo estadounidense. Con AdSense y visitas europeas, lo prudente es esperar menos.
+
+**Cómo trabajó, según el vídeo:**
+
+1. Dedicó media hora a elegir el tema. Descartó una calculadora de edad de perros por la competencia y vio que las de impuestos eran incómodas de usar.
+2. Empezó con 20 a 40 países. Al revisarlos descubrió muchos datos falsos de la IA y obligó a Claude a comprobar cada cifra en webs oficiales.
+3. Hizo que Claude convirtiera la documentación de Google en una lista de control para revisar cada página.
+4. Conectó Claude a Search Console y Bing para ver qué búsquedas ya mostraban su web.
+5. Esperó a tener muchas visitas antes de poner anuncios.
+6. No compró enlaces: otras webs citaron sus datos.
+7. Creó una API de su calculadora que piensa cobrar a empresas.
+
+**Qué copiar:** datos oficiales, revisión de cada cifra, una herramienta más cómoda que las demás y mejora de las páginas que Google ya muestra en los puestos 8 a 20.
 
 **Qué no copiar:** las páginas en serie. Él mismo reconoce que las creó más rápido de lo que podía hacerlas útiles.
 
@@ -74,12 +90,14 @@ Fuentes: [plazos, Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede
 
 ### Escenarios de anuncios (supuestos)
 
-| Visitas al mes | A 5 € por 1.000 | A 10 € por 1.000 | A 16 € por 1.000 |
+| Visitas al mes | Prudente: 5 € por 1.000 | Medio: 10 € por 1.000 | Techo: 16 € por 1.000 |
 |---:|---:|---:|---:|
 | 3.000 | 15 € | 30 € | 48 € |
 | 10.000 | 50 € | 100 € | 160 € |
 | 30.000 | 150 € | 300 € | 480 € |
 | 60.000 | 300 € | 600 € | 960 € |
+
+La última columna se parece al caso de Kloss, con otra red y público de EE. UU. No la uses para hacer planes.
 
 **Con AdSense solo, esto es un complemento durante mucho tiempo.** Por eso importa la segunda vía.
 
@@ -154,6 +172,8 @@ Entre 8 y 12 páginas buenas por idioma bastan para empezar. Nada de una página
 
 ### Semanas 6 a 10: pedir AdSense
 
+AdSense es el **puente**, no la meta. Úsalo con pocos anuncios hasta llegar a los requisitos de Journey y entonces compara. Kloss prefirió esperar sin anuncios por miedo a frenar el crecimiento; es su opinión, no un dato probado.
+
 1. Comprueba que hay varias herramientas, explicaciones propias, contacto y privacidad.
 2. Solicita AdSense. Desde ahora hay que [verificar la identidad antes de que salgan anuncios](https://support.google.com/adsense/answer/1709871?hl=es).
 3. Pon tu código en `adsense_editor` y vuelve a publicar.
@@ -187,7 +207,7 @@ Son umbrales míos (**supuestos**), para que no gastes un año sin señales:
 
 - **A los 90 días:** si Search Console no muestra ninguna página entre los 30 primeros puestos y ninguna inmobiliaria la usa, cambia de forma de difusión antes de crear más páginas.
 - **El 31 de mayo de 2027:** menos de 1.000 visitas al mes tras el pico de abril significa que no hay que invertir más dinero. Mantén la web hasta diciembre.
-- **El 31 de diciembre de 2027:** menos de 5.000 visitas al mes en el último trimestre significa cerrar o vender. Más de 15.000 significa añadir francés y sueco.
+- **El 31 de diciembre de 2027:** menos de 5.000 visitas al mes en el último trimestre significa cerrar o vender. Más de 15.000 significa añadir francés y sueco, y ofrecer la calculadora de pago a inmobiliarias y gestorías.
 
 ## 11. Riesgos
 
@@ -207,6 +227,8 @@ Copia y pega, de uno en uno:
 
 > Crea la calculadora del coste de comprar casa para la Comunitat Valenciana, Andalucía, Murcia, Baleares, Cataluña y Canarias. Saca cada tipo de la norma autonómica vigente, enlázala y escribe pruebas. Si un dato no se confirma, no lo publiques.
 
+> Lee las directrices oficiales de Google sobre contenido útil y SEO técnico. Conviértelas en una lista de control y revisa con ella cada página antes de publicarla. Dime qué falla en cada una.
+
 > Te paso la exportación de Search Console. Dime las 5 páginas en puestos 8 a 20 con más impresiones, qué busca la gente y qué le falta a cada una. No crees páginas nuevas si puedes mejorar una existente.
 
 ## 13. Los vídeos y el cuaderno
@@ -223,6 +245,4 @@ El cuaderno de NotebookLM se llama **«Ganar dinero con Claude + Google AdSense 
 | [The SIMPLEST Way To Make Money Online With Claude AI](https://www.youtube.com/watch?v=JrFZ_ky7AzE) | Míralo con cautela |
 | [Gana dinero con Google Adsense en menos de 24h](https://www.youtube.com/watch?v=hJIXEzLh3wQ) | En español; desconfía del plazo del título |
 
-**Límite importante:** no he podido ver los vídeos ni leer sus transcripciones. NotebookLM no me dejó leer las fuentes ni usar su chat, que por ahora son funciones de acceso anticipado para herramientas como la mía. Los elegí por título y descripción, y las conclusiones salen de las fuentes escritas.
-
-Tú sí puedes preguntar en el cuaderno. Prueba con: *«Según el vídeo de Daniel Kloss, ¿qué haría distinto si empezara hoy? Cita el momento exacto.»*
+**Límite:** no he visto los vídeos. Del de Kloss uso el resumen de NotebookLM que me pasaste. Los otros seis están elegidos por título y descripción, y sus consejos aún no están en esta guía.
