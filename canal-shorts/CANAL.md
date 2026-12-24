@@ -2,6 +2,16 @@
 
 Preparado el 24 de diciembre de 2026. Lo marcado **supuesto** es una apuesta mía, no un dato.
 
+## Cambio de rumbo (24 de diciembre)
+
+El primer Short, «La cabra», no gustó: ni la historia ni el estilo enganchaban. Ahora hacemos **cuentos en mundos imposibles con un final que le da la vuelta a todo**. Reglas en [ESTILO.md](ESTILO.md); primer vídeo, [Una ballena se acaba de comer el sol](guiones/02-sol.md).
+
+- El nombre sigue sirviendo: al final, **la historia te la ha colado a ti**.
+- Se mantienen el método, la prueba de 12 Shorts y las reglas de dinero. Los 12 pasan a ser cuentos de este tipo.
+- Los datos de nicho de abajo son de historias de picaresca. Que este formato funcione es una **apuesta sin comprobar**.
+
+**Lo que sigue describe el plan original y se conserva por los datos.**
+
 ## El canal
 
 **Historias de listos que se la cuelan a alguien con poder, contadas por quien se la tragó.** Unas son cuentos propios y otras son reales, y siempre se dice cuál es cuál.
@@ -77,13 +87,13 @@ En *Érase un listillo*, además, los cuentos pasan a menudo de 50.000 y varias 
 - **Usuario:** `@NosLaColo`. El 24 de diciembre no existía ningún canal con él; compruébalo al crearlo.
 - **Descripción:**
 
-  > Historias de gente muy lista, contadas por quien se la tragó: yo.
+  > Mundos que no existen. Historias que no son lo que parecen.
   >
-  > Unas son cuentos y otras pasaron de verdad. En cada vídeo te digo cuál es cuál y, si es real, de dónde sale.
+  > Cuando creas que lo has entendido, vuelve a verlo.
 
-- **Foto:** la cara del engañado, con su gorra, sobre fondo naranja. Tiene que leerse en pequeño.
-- **Cabecera:** el mismo personaje mirando a un lado mientras algo pasa a su espalda.
-- **Estilo:** [teatrillo de papel](ESTILO.md), con el mismo engañado siempre y el naranja reservado para el truco.
+- **Foto:** la cara de Chispa sobre un cielo magenta. Tiene que leerse en pequeño.
+- **Cabecera:** la ballena saltando hacia el sol, con Chispa pequeña delante.
+- **Estilo:** [mundos imposibles](ESTILO.md), siempre con Chispa.
 - **Idioma:** acento de España y palabras que también se entiendan en México.
 - **No es contenido para niños.** Márcalo así al crear el canal.
 

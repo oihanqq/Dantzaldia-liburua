@@ -1,0 +1,92 @@
+{
+ "timbre": "mundos/voz/narradora.wav",
+ "escenas": [
+  {
+   "id": "come",
+   "voz": "Una ballena se acaba de comer el sol.",
+   "tono": "asombrada, con urgencia",
+   "toma": 1,
+   "pausa": 0.22
+  },
+  {
+   "id": "frio",
+   "voz": "Y sin sol, en diez minutos estamos todos congelados.",
+   "tono": "tensa, rápida",
+   "toma": 1
+  },
+  {
+   "id": "salto",
+   "voz": "Así que salto dentro de su boca.",
+   "tono": "decidida, emocionada",
+   "toma": 0
+  },
+  {
+   "id": "lunas",
+   "voz": "Esperaba oscuridad. Pero dentro hay lunas.",
+   "tono": "maravillada, susurrando",
+   "toma": 2,
+   "pausa": 0.45
+  },
+  {
+   "id": "cientos",
+   "voz": "Cientos de lunas. Todas las que un día desaparecieron.",
+   "tono": "maravillada, susurrando",
+   "toma": 0
+  },
+  {
+   "id": "fondo",
+   "voz": "Y al fondo, mi sol. Temblando de miedo.",
+   "tono": "tierna, extrañada",
+   "toma": 2,
+   "pausa": 0.3
+  },
+  {
+   "id": "agarro",
+   "voz": "Lo agarro y salgo disparado.",
+   "tono": "rápida, con energía",
+   "toma": 2
+  },
+  {
+   "id": "llora",
+   "voz": "Y la ballena llora. Me suplica que no.",
+   "tono": "triste, íntima",
+   "toma": 0,
+   "pausa": 0.25
+  },
+  {
+   "id": "caso",
+   "voz": "No le hago caso.",
+   "tono": "seca",
+   "toma": 1,
+   "pausa": 0.3
+  },
+  {
+   "id": "heroe",
+   "voz": "Vuelve la luz. ¡Soy un héroe!",
+   "tono": "eufórica",
+   "toma": 2,
+   "pausa": 0.4
+  },
+  {
+   "id": "mira",
+   "voz": "Pero la ballena no me mira a mí. Mira detrás de mí.",
+   "tono": "inquieta, cada vez más bajo",
+   "toma": 1,
+   "pausa": 0.35
+  },
+  {
+   "id": "noera",
+   "voz": "No se estaba comiendo el sol.",
+   "tono": "susurro de miedo, lento",
+   "toma": 2,
+   "pausa": 0.45
+  },
+  {
+   "id": "escondia",
+   "voz": "Lo estaba escondiendo.",
+   "tono": "susurro de miedo, muy lento",
+   "toma": 2,
+   "pausa": 0.32
+  }
+ ]
+}

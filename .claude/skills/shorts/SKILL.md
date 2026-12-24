@@ -16,7 +16,8 @@ Tiene que pasar los cinco filtros:
 
 1. Se entiende en una frase.
 2. Al oírla, alguien pregunta «¿para qué?» o «¿y qué pasó?». Si diría «vale», fuera.
-3. Encaja con la ficha: alguien listo, una acción rara y **alguien con poder que pierde algo**.
+3. Encaja con el rumbo actual (`ESTILO.md`): una imagen imposible y enorme desde el primer fotograma,
+   mucho en juego y **un final que cambia lo que creías haber visto**.
 4. Tiene 3 o 4 momentos en que todo empeora o cambia. Si no, no da para un minuto.
 5. No está quemada. Busca en YouTube en español; con vidIQ cuesta 5 créditos y hay 150 al mes, así que
    mira antes el saldo. Si hay varios Shorts recientes parados en 1.000-1.500 visitas, descártala.
@@ -63,8 +64,8 @@ Entrega: guion, duración, dos títulos, fuentes y lo que quede por comprobar.
 
 ## 4. Producir el vídeo
 
-Lee `canal-shorts/ESTILO.md`: estilo, reglas (el naranja es el truco; el engañado es siempre el mismo),
-voz y pasos. Parte de `canal-shorts/produccion/01-cabra/`. Las frases de `escenas.json` son las del guion, sin cambios.
+Lee `canal-shorts/ESTILO.md`: mundos imposibles en 3D, un viaje sin cortes, siempre con Chispa y con un giro final.
+Parte de `canal-shorts/mundos/01-sol/`. El usuario rechazó el estilo de papel y las historias cotidianas: no los uses. Las frases de `escenas.json` son las del guion, sin cambios.
 
 Antes de entregar: transcribe el audio final y compáralo con el guion, mira al menos tres fotogramas de cada
 escena, y comprueba que la primera imagen se entiende sin sonido y que ningún subtítulo tapa lo importante.

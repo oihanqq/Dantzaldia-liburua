@@ -3,3 +3,9 @@ canal-shorts/produccion/*/voz.wav
 canal-shorts/produccion/*/mezcla.wav
 canal-shorts/produccion/*/prueba.json
 canal-shorts/produccion/__pycache__/
+canal-shorts/mundos/*/tomas/
+canal-shorts/mundos/*/voz.wav
+canal-shorts/mundos/*/mezcla.wav
+canal-shorts/mundos/*/prueba.json
+canal-shorts/mundos/*/p[0-9].mp4
+canal-shorts/mundos/*/lista.txt
