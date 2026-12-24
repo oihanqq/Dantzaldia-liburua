@@ -4,7 +4,7 @@ Preparado el 24 de diciembre de 2026. Lo marcado **supuesto** es una apuesta mí
 
 ## El canal
 
-**Trucos reales que engañaron a reyes, ejércitos, leyes y empresas, contados por quien se los tragó.**
+**Historias de listos que se la cuelan a alguien con poder, contadas por quien se la tragó.** Unas son cuentos propios y otras son reales, y siempre se dice cuál es cuál.
 
 El narrador es la víctima: el funcionario, el guardia, el cajero, el piloto. Ve algo raro, saca la conclusión equivocada y se entera de la verdad al final.
 
@@ -19,17 +19,17 @@ Por qué encaja con el método:
 
 | | |
 |---|---|
-| Nicho | Ingenio y engaños reales. Español, público de España y Latinoamérica |
-| Estado | **Vivo** |
+| Nicho | Ingenio y picaresca. Español, público de España y Latinoamérica |
+| Estado | **Vivo, pero lleno.** Muchos canales pequeños despegan y muchos más cuentan lo mismo sin salir de 1.500 visitas |
 | Qué gana | Alguien listo hace algo raro para burlar a alguien poderoso |
 | Cómo arranca | Acción visible e incomprensible, sin contexto |
 | En juego | Antes del segundo 10 |
-| El secreto | Para qué lo hace. Se guarda hasta el último tercio |
+| El secreto | Para qué lo hace o cómo lo consigue. Al menos uno de los dos se guarda hasta el último tercio |
 | Cierre | Vuelve a la imagen del principio. No pide nada |
 | Forma | Historia con una pregunta hasta el final |
 | Título | Acción rara… y consecuencia |
 | Duración | 50-65 segundos |
-| El hueco | Que lo cuente el engañado |
+| El hueco | Historias que nadie ha contado, narradas por el engañado |
 
 ### Canales pequeños que despegan
 
@@ -41,12 +41,35 @@ Por qué encaja con el método:
 
 Datos del 24 de diciembre de 2026, sobre 45, 32 y 36 Shorts. Suscriptores según vidIQ. Son canales que encontré *porque* tenían éxitos: los que fracasaron del todo no salen aquí.
 
-### Lo que enseñan sus fracasos
+### Las historias famosas están quemadas
 
-- **Un dato curioso no basta.** El caballo que sabía sumar falló en dos canales distintos: 2.200 y 2.800 visitas.
-- **La misma historia rinde distinto según se cuente.** Bir Tawil, la tierra que nadie quiere: 30.000 como dato («La tierra que NINGÚN país quiere») y 535.000 como pelea entre dos países.
-- **No destripes en el título** (**supuesto**, no pude leer el guion). «El cadáver que engañó a Hitler»: 3.600. «Los fusiles que disparaban sin nadie»: 551.000.
-- **Ojo con la historia real contada como lección.** En *Érase un listillo*, los chistes y cuentos pasan de 100.000 y varias historias reales se quedan entre 1.000 y 6.000. Puede ser porque algunas sean más antiguas, pero la norma es clara: contar la escena, no la lección.
+Buscamos en español cuatro de nuestras primeras ideas. Las cuatro ya estaban hechas muchas veces:
+
+| Historia | Qué encontramos |
+|---|---|
+| Se llaman Salmón por sushi gratis | Una con 607.000 visitas. Las dos más recientes, de canales con unos 40 suscriptores: 1.538 y 1.216 |
+| Tanques inflables del Ejército Fantasma | Más de 10 en dos meses. Casi todas entre 1.000 y 3.500; la mejor, 24.329 |
+| Barco disfrazado de isla | Más de 14 en tres meses. La mejor, 34.046 |
+| 99 móviles y un atasco falso | Más de 12 recientes. Casi todas por debajo de 1.500 |
+
+Contarlas bien no basta: ya hay buenos arranques entre las que se quedaron en 1.000.
+
+### Lo que distingue éxitos y fracasos por dentro
+
+Leídos seis guiones completos:
+
+| Short | Visitas | Qué hace |
+|---|---:|---|
+| 20 policías cavan el huerto de un abuelo | 987.000 | **Es un cuento.** No sabes qué buscan hasta el segundo 31 ni por qué cavan hasta el 48. Pierde un comisario |
+| Los fusiles que disparaban solos | 551.000 | Sabes qué se juegan, no cómo lo harán hasta el 41 |
+| Las casas que Madrid escondió al rey | 92.000 | Norma injusta y un inspector burlado. La intención se sabe pronto |
+| El cadáver que engañó a Hitler | 3.600 | A los 15 segundos ya sabes para qué y cómo |
+| El caballo que sabía sumar | 2.200 | Guarda la respuesta, **pero nadie pierde nada** |
+| La taza con una pared | 1.200 | Se entiende enseguida y solo peligra un bigote |
+
+De ahí salen dos reglas: **que alguien con poder pierda algo** y **que falte el para qué o el cómo**. Son seis casos: orientan, no demuestran.
+
+En *Érase un listillo*, además, los cuentos pasan a menudo de 50.000 y varias historias reales se quedan entre 1.000 y 6.000.
 
 ## Montar el canal
 
@@ -54,9 +77,9 @@ Datos del 24 de diciembre de 2026, sobre 45, 32 y 36 Shorts. Suscriptores según
 - **Usuario:** `@NosLaColo`. El 24 de diciembre no existía ningún canal con él; compruébalo al crearlo.
 - **Descripción:**
 
-  > Trucos reales que engañaron a reyes, ejércitos, leyes y empresas. Contados por quien se los tragó: yo.
+  > Historias de gente muy lista, contadas por quien se la tragó: yo.
   >
-  > Los hechos son reales y están documentados. El narrador, no: es alguien que podría haber estado allí. Fuentes en cada vídeo.
+  > Unas son cuentos y otras pasaron de verdad. En cada vídeo te digo cuál es cuál y, si es real, de dónde sale.
 
 - **Foto:** cara de dibujo muy simple, con una ceja levantada, sobre un color plano. Tiene que leerse en pequeño.
 - **Cabecera:** el mismo personaje mirando a un lado mientras algo pasa a su espalda.
@@ -64,32 +87,36 @@ Datos del 24 de diciembre de 2026, sobre 45, 32 y 36 Shorts. Suscriptores según
 - **Idioma:** español neutro, sin jerga que no se entienda en México.
 - **No es contenido para niños.** Márcalo así al crear el canal.
 
-## Los 10 primeros
+## Las ideas
 
-| # | Quién lo cuenta | Primera imagen | Hechos |
+### Cuentos propios
+
+| # | Quién lo cuenta | Primera imagen | Por qué era (no se cuenta antes) |
 |---|---|---|---|
-| 1 | Funcionario del registro | Un chico pide llamarse Salmón | **Comprobado.** [Guion](guiones/01-salmon.md) |
-| 2 | Ciclista francés, 1944 | Cuatro soldados levantan un tanque con las manos | [Smithsonian](https://www.smithsonianmag.com/history/when-an-army-of-artists-fooled-hitler-71563360/) |
-| 3 | Piloto japonés, 1942 | Esa isla no estaba ahí ayer | [Australian War Memorial](https://www.awm.gov.au/exhibitions/alliesinadversity/australia/crijnssen). Las fechas varían según la fuente |
-| 4 | Directivo de televisión, 1984 | Un concursante gana y no deja de pulsar | [Museum of Play](https://www.museumofplay.org/blog/luckiest-man-in-game-shows/) |
-| 5 | Conductor en Berlín | Un hombre arrastra un carrito por una calle vacía | Por comprobar |
-| 6 | Cliente que quiere mesa | El mejor restaurante de Londres nunca tiene sitio | Por comprobar |
-| 7 | Aficionado en un estadio | Miles de personas levantan una cartulina sin saber qué pone | Por comprobar |
-| 8 | Cartógrafo | Dibujo un pueblo que no existe, a propósito | Por comprobar |
-| 9 | Vendedor de lotería | Un señor quiere todos los números | Por comprobar |
-| 10 | Campesino francés | Hay soldados vigilando un campo de patatas | Por comprobar; tiene parte de leyenda |
+| 1 | Vigilante de galería | Un señor llora ante el cuadro más feo | [Guion hecho](guiones/01-cabra.md) |
+| 2 | Inspector de hoteles | Todas las habitaciones son la número 7 | El impuesto se paga por número de habitación |
+| 3 | Cajera | Una abuela compra una sola uva cada día | El tique da dos horas de aparcamiento gratis |
+| 4 | Guardia de tráfico | Una vaca con matrícula | Por el puente no pasan animales; vehículos, sí |
+| 5 | Guardia del parque | Un hombre riega una estatua en plena sequía | Solo se permite regar monumentos, y su huerto está debajo |
+| 6 | Revisor de tren | Un pasajero viaja siempre con una puerta | Por decidir |
 
-Antes de escribir cada uno hay que buscar si ya existe un Short igual en español. No he podido hacerlo para estos.
+Son premisas mías. Antes de escribir cada una hay que buscar si ya existe, como con la 1.
+
+### Historias reales
+
+Seis, y **solo si casi nadie las ha contado en español**. Mejor buscarlas donde otros no miran: prensa antigua, archivos locales, sentencias curiosas, historias de tu zona o de tu familia que se puedan documentar. Aquí tu ayuda vale más que cualquier buscador.
+
+Descartadas por repetidas: salmón, tanques inflables, barco-isla y carrito de móviles. Las patatas vigiladas también tienen ya un Short de 119.800. El concursante de 1984 está sin mirar.
 
 ## La prueba: 12 Shorts en 4 semanas
 
-Tres por semana. **6 contados por el engañado y 6 por un narrador normal**, alternados. Así sabremos si nuestra idea propia suma o resta.
+Tres por semana. **6 cuentos propios y 6 historias reales poco contadas**, alternados y siempre con la voz del engañado. Cambiamos una sola cosa para saber qué funciona.
 
 | Resultado (**supuesto**) | Qué hacemos |
 |---|---|
 | Alguno pasa de 50.000 | Seguimos y hacemos más de ese tipo |
-| La mediana queda entre 1.000 y 10.000 | Miramos en qué segundo se van y arreglamos esa parte |
-| Ninguno pasa de 2.000 | Cambiamos el tipo de historia, no el método |
+| La mediana queda entre 2.000 y 10.000 | Miramos en qué segundo se van y arreglamos esa parte |
+| Ninguno pasa de 2.000 | Estamos donde se atasca casi todo el mundo: cambiamos el tipo de historia |
 
 ## Dinero
 
@@ -106,7 +133,7 @@ Empezando hoy no llegamos antes del cambio. Y 20 millones en 90 días son 222.00
 
 YouTube no paga el contenido [genérico o repetitivo](https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/). Usar IA está permitido; fabricar vídeos casi iguales, no. Así que:
 
-- Guion propio, con fuente, y nada traducido ni copiado de otro canal.
+- Guion propio, con fuente si es real, y nada traducido ni copiado de otro canal.
 - Tres buenos por semana antes que tres al día.
 - Mejor tu voz que una sintética.
 - Nada de enseñar a estafar: el engañado es poderoso o el daño es leve.

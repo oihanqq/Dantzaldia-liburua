@@ -1,4 +1,7 @@
-# 01 · Salmón
+# Salmón (descartado)
+
+> No se graba. Hay muchos Shorts de esta historia en español y los más recientes no pasan de 1.538 visitas.
+> Además, uno de ellos afirma que al «Sueño de Salmón» más famoso aún le quedaba un cambio de nombre: el final necesitaría revisión.
 
 - **Título:** Quiere llamarse SALMÓN… y trae los papeles en regla 🐟
 - **Título B:** Todos querían el mismo nombre… y era un pescado 🐟
@@ -37,4 +40,3 @@ Pero alguno ya había gastado los tres cambios. Buenos días, señor Salmón. (V
 - Queja del viceministro del Interior: [Jakarta Post](https://www.thejakartapost.com/life/2021/03/19/taiwan-pleads-with-citizens-not-to-change-name-to-salmon.html).
 - Las cifras de personas van de unas 150 a 331 según la fuente. Por eso el guion no da ninguna.
 - **Inventado para contarlo:** el funcionario, que siga a un cliente y que el último sea el mismo chico.
-- **Por comprobar antes de grabar:** si ya hay un Short igual en español.

@@ -16,11 +16,14 @@ Tiene que pasar los cinco filtros:
 
 1. Se entiende en una frase.
 2. Al oírla, alguien pregunta «¿para qué?» o «¿y qué pasó?». Si diría «vale», fuera.
-3. Encaja con lo que gana en la ficha: alguien listo, una acción rara y alguien poderoso burlado.
+3. Encaja con la ficha: alguien listo, una acción rara y **alguien con poder que pierde algo**.
 4. Tiene 3 o 4 momentos en que todo empeora o cambia. Si no, no da para un minuto.
-5. No hay ya un Short igual en español. Búscalo; si no puedes, dilo.
+5. No está quemada. Busca en YouTube en español; con vidIQ cuesta 5 créditos y hay 150 al mes, así que
+   mira antes el saldo. Si hay varios Shorts recientes parados en 1.000-1.500 visitas, descártala.
+   Las anécdotas famosas de internet casi siempre lo están. Si no puedes buscar, dilo.
 
-Comprueba los hechos con dos fuentes **antes** de escribir. Si las fuentes no coinciden, quita el
+Puede ser cuento propio o historia real. El cuento se marca como cuento en la descripción y no imita
+chistes ni guiones de otros canales. En lo real, comprueba los hechos con dos fuentes **antes** de escribir. Si las fuentes no coinciden, quita el
 dato o dilo. Si es leyenda, se descarta o se cuenta como leyenda.
 
 ## 2. Guion, escrito al revés
@@ -30,18 +33,19 @@ dato o dilo. Si es leyenda, se descarta o se cuenta como leyenda.
 3. El medio, sin destripar:
    - Antes del segundo 10, qué se puede perder.
    - Algo nuevo cada 10-15 segundos; nunca 20 sin novedad.
+   - Falta siempre el para qué o el cómo. Si a mitad ya se saben los dos, el Short se ha acabado.
    - Una pista falsa: lo que creería cualquiera.
    - La respuesta, en el último tercio. Si algo se explica antes, que quede abierta otra pregunta mayor.
 4. El final no pide nada: ni like, ni suscripción, ni segunda parte.
 
 Frases de 15 palabras como mucho, salvo excepción justificada. 50-65 segundos. Entre paréntesis,
-qué se ve. Voz según toque en la prueba: el engañado en primera persona o un narrador normal.
+qué se ve. Lo cuenta siempre el engañado, en primera persona.
 
 No copies frases de los canales de referencia. El título muestra la acción rara, nunca la respuesta.
 
 ## 3. Cronómetro (obligatorio)
 
-Guarda el guion en `canal-shorts/guiones/NN-nombre.md` siguiendo `01-salmon.md`, con el bloque
+Guarda el guion en `canal-shorts/guiones/NN-nombre.md` siguiendo `01-cabra.md`, con el bloque
 `guion` y las marcas `[ARRANQUE] [JUEGO] [GIRO] [RESPUESTA] [FINAL]`, y ejecuta:
 
 ```bash
@@ -69,5 +73,5 @@ Sin datos, avisa de que es una suposición. Cambia **solo** la parte que falla:
 | Se van al final | No responde, se alarga o pide algo |
 | Retiene, pero pocas visitas | La idea o el formato, no el guion |
 
-Apunta el resultado en la tabla de `canal-shorts/CANAL.md` o en una nueva, con la voz usada.
+Apunta el resultado en `canal-shorts/CANAL.md`, indicando si era cuento o historia real.
 Un solo vídeo no demuestra nada: saca conclusiones por grupos.
