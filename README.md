@@ -27,4 +27,4 @@ Vídeos cortos con datos del INE que llevan a una calculadora. Empieza por [`maq
 
 ## Canal de Shorts: Nos la coló
 
-Nicho, montaje, ideas y guiones. Empieza por [`canal-shorts/CANAL.md`](canal-shorts/CANAL.md). El método está en [`canal-shorts/ANALISIS-VIDEO.md`](canal-shorts/ANALISIS-VIDEO.md).
+Nicho, montaje, ideas y guiones. Empieza por [`canal-shorts/CANAL.md`](canal-shorts/CANAL.md). El método está en [`canal-shorts/ANALISIS-VIDEO.md`](canal-shorts/ANALISIS-VIDEO.md). Subir y analizar los vídeos en YouTube: [`canal-shorts/publicar/LEEME.md`](canal-shorts/publicar/LEEME.md).

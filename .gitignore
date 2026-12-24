@@ -9,3 +9,8 @@ canal-shorts/mundos/*/mezcla.wav
 canal-shorts/mundos/*/prueba.json
 canal-shorts/mundos/*/p[0-9].mp4
 canal-shorts/mundos/*/lista.txt
+.env
+*.env
+env_*
+*client_secret*.json
+canal-shorts/publicar/__pycache__/
