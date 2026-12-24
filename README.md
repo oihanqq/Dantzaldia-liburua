@@ -24,3 +24,7 @@ Plan completo, web terminada y material de venta. Empieza por [`adsense-sistema/
 ## Máquina de reels
 
 Vídeos cortos con datos del INE que llevan a una calculadora. Empieza por [`maquina-reels/PLAN.md`](maquina-reels/PLAN.md).
+
+## Canal de Shorts: Nos la coló
+
+Nicho, montaje, ideas y guiones. Empieza por [`canal-shorts/CANAL.md`](canal-shorts/CANAL.md). El método está en [`canal-shorts/ANALISIS-VIDEO.md`](canal-shorts/ANALISIS-VIDEO.md).
