@@ -81,10 +81,10 @@ En *Érase un listillo*, además, los cuentos pasan a menudo de 50.000 y varias 
   >
   > Unas son cuentos y otras pasaron de verdad. En cada vídeo te digo cuál es cuál y, si es real, de dónde sale.
 
-- **Foto:** cara de dibujo muy simple, con una ceja levantada, sobre un color plano. Tiene que leerse en pequeño.
+- **Foto:** la cara del engañado, con su gorra, sobre fondo naranja. Tiene que leerse en pequeño.
 - **Cabecera:** el mismo personaje mirando a un lado mientras algo pasa a su espalda.
-- **Estilo:** dibujo plano, pocos colores y el mismo personaje siempre, con distinto uniforme en cada historia.
-- **Idioma:** español neutro, sin jerga que no se entienda en México.
+- **Estilo:** [teatrillo de papel](ESTILO.md), con el mismo engañado siempre y el naranja reservado para el truco.
+- **Idioma:** acento de España y palabras que también se entiendan en México.
 - **No es contenido para niños.** Márcalo así al crear el canal.
 
 ## Las ideas
@@ -135,5 +135,5 @@ YouTube no paga el contenido [genérico o repetitivo](https://techcrunch.com/202
 
 - Guion propio, con fuente si es real, y nada traducido ni copiado de otro canal.
 - Tres buenos por semana antes que tres al día.
-- Mejor tu voz que una sintética.
+- La voz es sintética, así que lo demás tiene que ser claramente nuestro: guion, personajes, dibujos y sonido propios. Nada de plantillas repetidas.
 - Nada de enseñar a estafar: el engañado es poderoso o el daño es leve.

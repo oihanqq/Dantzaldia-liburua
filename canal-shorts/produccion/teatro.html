@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:Rotulo;src:url(fuentes/rotulo.woff2);font-weight:100 900}body{margin:0;background:#222}canvas{display:block}</style><canvas id=k width=1080 height=1920></canvas>
+<script src=papel.js></script><script>
+const lienzo=document.getElementById('k');c=lienzo.getContext('2d');let G,ACTUAL;const boca=t=>{const x=ACTUAL.ini+t;const p=G.palabras.find(p=>x>=p.a&&x<p.b);return p?.35+.65*Math.abs(Math.sin((x-p.a)*17+1)):0};
+const limpia=s=>s.toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}]/gu,'');
+async function prepara(g){G=g;await document.fonts.load('700 70px Rotulo');await new Promise((r,x)=>{const s=document.createElement('script');s.src=g.carpeta+'/escenas.js';s.onload=r;s.onerror=x;document.head.append(s)})}
+function pinta(t){const e=ACTUAL=G.escenas.findLast(e=>t>=e.ini)||G.escenas[0];const pose=Math.floor((t-e.ini)*12)/12; // 12 poses por segundo: aire de stop-motion
+ const q=w=>{const p=G.palabras.find(p=>p.e===e.n&&limpia(p.w)===limpia(w));if(!p)throw Error('No se dice «'+w+'» en '+e.id);return p.a-e.ini};
+ c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;ESCENAS[e.id](pose,e.dur,q);
+ subtitulo(G.grupos.find(g=>t>=g.a&&t<g.b),t);fibraEncima(e.n)}
+function foto(t,tipo='image/jpeg',cal=.95){pinta(t);return lienzo.toDataURL(tipo,cal).split(',')[1]}
+</script>

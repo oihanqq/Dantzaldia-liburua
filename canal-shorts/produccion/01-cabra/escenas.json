@@ -1,0 +1,224 @@
+{
+ "escenas": [
+  {
+   "id": "llora",
+   "voz": "Este señor lleva nueve días llorando delante del cuadro más feo de la galería.",
+   "tono": "tono seco, serio, resignado",
+   "toma": 0
+  },
+  {
+   "id": "cabra",
+   "voz": "Es una cabra. Mal hecha. Con cinco patas.",
+   "tono": "tono seco, pausas entre frases",
+   "toma": 2,
+   "pausa": 0.3
+  },
+  {
+   "id": "vigilante",
+   "voz": "Yo soy el vigilante. Y el viernes tengo que tirarla a la basura.",
+   "tono": "tono seco, serio, resignado",
+   "toma": 1
+  },
+  {
+   "id": "pregunta",
+   "voz": "Le pregunto si está bien. «Usted no lo entiende», me dice. Y llora más fuerte.",
+   "tono": "tono de conversación, incómodo",
+   "toma": 1,
+   "pausa": 0.22
+  },
+  {
+   "id": "silla",
+   "voz": "Vale. Sería la cabra de su difunta esposa. Le traigo una silla.",
+   "tono": "tono comprensivo, seco",
+   "toma": 1
+  },
+  {
+   "id": "fila",
+   "voz": "Al día siguiente ya hay gente mirando al señor que mira la cabra.",
+   "tono": "tono extrañado",
+   "toma": 0
+  },
+  {
+   "id": "critico",
+   "voz": "Una señora se seca los ojos. Un crítico escribe que la quinta pata es la soledad.",
+   "tono": "tono incrédulo, seco",
+   "toma": 1
+  },
+  {
+   "id": "cola",
+   "voz": "El jueves, la cola da la vuelta al edificio.",
+   "tono": "tono incrédulo",
+   "toma": 1
+  },
+  {
+   "id": "viernes",
+   "voz": "Llega el viernes. Voy a descolgarla. Y un millonario me agarra la mano.",
+   "tono": "tono de suspense, animado",
+   "toma": 3
+  },
+  {
+   "id": "venta",
+   "voz": "Paga por ella más que por toda la sala.",
+   "tono": "tono asombrado",
+   "toma": 0
+  },
+  {
+   "id": "firma",
+   "voz": "Entonces el señor se seca las lágrimas, pide un bolígrafo y firma el recibo.",
+   "tono": "tono lento, sospechando",
+   "toma": 1,
+   "pausa": 0.35
+  },
+  {
+   "id": "era",
+   "voz": "La cabra la había pintado él.",
+   "tono": "tono grave, lento, derrotado",
+   "toma": 3,
+   "pausa": 0.6
+  },
+  {
+   "id": "burro",
+   "voz": "Hoy ha vuelto. Está delante de un burro con tres orejas. Y me ha pedido la silla.",
+   "tono": "tono seco, resignado",
+   "toma": 1,
+   "pausa": 0.3
+  }
+ ],
+ "silencio": "era",
+ "efectos": [
+  {
+   "en": "llora",
+   "suena": "gota",
+   "veces": 9,
+   "cada": 0.47,
+   "mas": 0.3
+  },
+  {
+   "en": "llora",
+   "palabra": "nueve",
+   "suena": "papel"
+  },
+  {
+   "en": "cabra",
+   "palabra": "cinco",
+   "suena": "pop",
+   "veces": 5
+  },
+  {
+   "en": "vigilante",
+   "palabra": "viernes",
+   "suena": "golpe",
+   "mas": -0.35,
+   "vol": 0.6
+  },
+  {
+   "en": "vigilante",
+   "palabra": "basura",
+   "suena": "golpe",
+   "mas": 0.3,
+   "vol": 0.5
+  },
+  {
+   "en": "pregunta",
+   "palabra": "fuerte",
+   "suena": "gota",
+   "veces": 8,
+   "cada": 0.09,
+   "mas": -0.3
+  },
+  {
+   "en": "silla",
+   "palabra": "sería",
+   "suena": "pop",
+   "mas": -0.2
+  },
+  {
+   "en": "silla",
+   "palabra": "silla",
+   "suena": "golpe",
+   "vol": 0.45
+  },
+  {
+   "en": "fila",
+   "palabra": "gente",
+   "suena": "pop",
+   "veces": 4,
+   "cada": 0.17,
+   "mas": -0.5,
+   "vol": 0.7
+  },
+  {
+   "en": "critico",
+   "palabra": "crítico",
+   "suena": "raya",
+   "mas": 0.2
+  },
+  {
+   "en": "critico",
+   "palabra": "quinta",
+   "suena": "golpe",
+   "mas": -0.35,
+   "vol": 0.7
+  },
+  {
+   "en": "cola",
+   "suena": "pop",
+   "mas": 0.5
+  },
+  {
+   "en": "viernes",
+   "suena": "golpe",
+   "vol": 0.7
+  },
+  {
+   "en": "viernes",
+   "palabra": "agarra",
+   "suena": "golpe",
+   "vol": 0.6
+  },
+  {
+   "en": "viernes",
+   "palabra": "mano",
+   "suena": "brillo",
+   "mas": -0.1,
+   "vol": 0.6
+  },
+  {
+   "en": "venta",
+   "suena": "papel",
+   "veces": 6,
+   "cada": 0.27,
+   "vol": 0.6
+  },
+  {
+   "en": "firma",
+   "palabra": "firma",
+   "suena": "raya"
+  },
+  {
+   "en": "era",
+   "palabra": "pintado",
+   "suena": "golpe",
+   "mas": -0.25
+  },
+  {
+   "en": "burro",
+   "suena": "gota",
+   "veces": 6,
+   "cada": 0.5,
+   "mas": 0.2
+  },
+  {
+   "en": "burro",
+   "palabra": "tres",
+   "suena": "pop",
+   "veces": 3
+  },
+  {
+   "en": "burro",
+   "palabra": "silla",
+   "suena": "golpe",
+   "vol": 0.45
+  }
+ ]
+}

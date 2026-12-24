@@ -61,7 +61,16 @@ Corrige lo que falle. Después comprueba lo que un programa no ve:
 
 Entrega: guion, duración, dos títulos, fuentes y lo que quede por comprobar.
 
-## 4. Revisar uno publicado
+## 4. Producir el vídeo
+
+Lee `canal-shorts/ESTILO.md`: estilo, reglas (el naranja es el truco; el engañado es siempre el mismo),
+voz y pasos. Parte de `canal-shorts/produccion/01-cabra/`. Las frases de `escenas.json` son las del guion, sin cambios.
+
+Antes de entregar: transcribe el audio final y compáralo con el guion, mira al menos tres fotogramas de cada
+escena, y comprueba que la primera imagen se entiende sin sonido y que ningún subtítulo tapa lo importante.
+No puedes oír la voz: dilo y pide que la escuche una persona.
+
+## 5. Revisar uno publicado
 
 Pide el dato de YouTube Studio: en qué segundo se va la gente y «Visto frente a deslizado».
 Sin datos, avisa de que es una suposición. Cambia **solo** la parte que falla:

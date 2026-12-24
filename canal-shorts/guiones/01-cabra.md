@@ -36,3 +36,4 @@ Hoy ha vuelto. Está delante de un burro con tres orejas. Y me ha pedido la sill
 - Escrito desde cero, sin partir de ningún Short de los canales de referencia.
 - En la descripción: «Cuento original».
 - Nadie vulnerable pierde nada: pica un millonario que quería presumir.
+- Vídeo terminado: [01-cabra.mp4](../produccion/01-cabra/01-cabra.mp4), 59 segundos. Estilo y voz en [ESTILO.md](../ESTILO.md).
