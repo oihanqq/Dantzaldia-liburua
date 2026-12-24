@@ -8,10 +8,10 @@ function guion(E,q){
  const comer=q('come','comer'),frio=E.frio.a,cong=q('frio','todos'),salta=E.salto.a,boca=q('salto','boca'),luna=q('lunas','lunas')-.12,fondo=E.fondo.a,elsol=q('fondo','sol'),tiembla=q('fondo','Temblando'),agarra=E.agarro.a,dispara=q('agarro','salgo'),llora=E.llora.a,vuelve=E.heroe.a,heroe=q('heroe','Soy'),pero=E.mira.a,mira2=q('mira','Mira',1),noera=E.noera.a,esc=E.escondia.a,fin=E.escondia.b;
  const tun=boca+.12;
  // --- mundos ---
- function cielo1(t){const g=comer+.10,c=S(g-.12,g+.16,t),no=S(g,g+.75,t),z=mz(-15,-3.2,fr(-.35,g,t))-(t>g?mz(0,4.5,S(g,frio+.6,t)):0);
-  const sacu=pul(g,.22,t)*.9,gir=S(frio-.1,frio+.35,t);let ch=[1.5,2.2+.25*Math.sin(t*3),2],ojo=mz([2.2,3.0,13.2],[2.6,3.0,14.6],t/2),m=mz([.6,10.6,-17],[.6,9.9,-17],t/2);
+ function cielo1(t){const g=comer+.10,c=S(g-.12,g+.16,t),no=S(g,g+.75,t),z=mz(-14,-2.6,F(t/g)**1.25)-(t>g?mz(0,4.5,S(g,frio+.6,t)):0);
+  const sacu=pul(g,.22,t)*.9+.10*ac(0,g,t),gir=S(frio-.1,frio+.35,t);let ch=[1.5,2.2+.25*Math.sin(t*3),2],ojo=mz([2.6,2.6,16.5],[2.2,3.0,12.6],S(0,g,t)),m=mz([.6,10.6,-17],[.6,9.9,-17],t/2);
   ojo=mz(ojo,[2.0,2.9,6.4],S(frio-.15,frio+.75,t));m=mz(m,[1.0,.2,-17],S(frio-.15,frio+.75,t));
-  return{mundo:'cielo',uBx:-2,uOp:.4,uA:[no,1-.94*c,z,1.6*S(g-.05,g+.25,t)],uB:[2.2,mz(30.2,19,ac(g-.15,g+.18,t)),mz(-15,-17,c),t>g+.12?0:4.7*(1-.35*c)],uC:[...ch,.55],uD:[S(frio+.5,cong+.5,t),-1.05,mz(2.9,.25,gir),0],uOjo:su3(ojo,tie(t,sacu)),uMira:m,uLente:mz(1.12,1.42,S(frio,frio+.8,t))}}
+  return{mundo:'cielo',uBx:-2,uOp:.4,uA:[no,1-.94*c,z,3.6*S(g-.05,g+.25,t)],uB:[t>g+.12?17:2.2,mz(30.8,20,ac(g-.10,g+.18,t)),mz(-15,-17,c),t>g+.12?0:4.7*(1-.35*c)],uC:[...ch,.55],uD:[S(frio+.5,cong+.5,t),-1.05,mz(2.9,.25,gir),0],uOjo:su3(ojo,tie(t,sacu)),uMira:m,uLente:mz(1.12,1.42,S(frio,frio+.8,t))}}
  function cielo2(t){const u=F((t-salta+.1)/(tun-salta+.25)),v=S(0,.62,u),w=ac(.50,1,u);
   const ch=[mz(mz(1.5,7.5,v),3.1,w),mz(2.6,31,fr(0,.62,u))-14*w,mz(mz(3,-5,v),-13.6,w)];
   let ojo=[ch[0]+mz(1.5,3.4,v)*(1-.8*w),ch[1]+mz(-1.6,6.2,v)*(1-.55*w),ch[2]+mz(8.5,6.5,v)*(1-.72*w)];const m=mz([ch[0]*.7,ch[1]+2.5,ch[2]-6],[3.0,12,-14.8],S(.18,.6,u));
@@ -38,6 +38,6 @@ function guion(E,q){
   if(i&&i!=7&&i!=8&&da<D){capas.unshift(plan[i-1][1](t));mez=S(0,D,da)}
   for(const k of[1,2,3,4,5]){const x=plan[k][0]+D/2;vel=Math.max(vel,Math.exp(-(((t-x)/.13)**2))*.9)}
   if(t>dispara&&t<llora)vel=Math.max(vel,.45);vel=Math.max(vel,.5*pul(noera-.12,.1,t),1.1*ac(esc+.3,fin,t));
-  const blanco=F(.55*pul(comer+.10,.07,t)+.8*Math.exp(-(((t-llora+.05)/.10)**2))+.45*pul(agarra+.12,.08,t)+.5*Math.exp(-(((t-luna+.05)/.09)**2)));
+  const blanco=F(.55*pul(comer+.10,.07,t)+.42*Math.exp(-(((t-llora+.05)/.09)**2))+.45*pul(agarra+.12,.08,t)+.5*Math.exp(-(((t-luna+.05)/.09)**2)));
   capas.forEach(c=>c.uT=t);return{capas,mez,post:{vel,blanco,negro:S(fin+.05,fin+.16,t),expo:1.06}}};
 }

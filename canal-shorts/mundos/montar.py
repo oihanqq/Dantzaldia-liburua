@@ -80,7 +80,7 @@ def video(d,partes=4):
     une(d,partes)
 def une(d,partes=4):
     (d/"lista.txt").write_text("".join(f"file 'p{i}.mp4'\n" for i in range(partes)))
-    subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-i",str(d/"lista.txt"),"-i",str(d/"mezcla.wav"),"-map","0:v","-map","1:a","-c:v","copy","-af","loudnorm=I=-14:TP=-1.5:LRA=11","-ar","48000","-c:a","aac","-b:a","192k","-shortest","-movflags","+faststart",str(d/f"{d.name}.mp4")],check=True); print("hecho")
+    subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-i",str(d/"lista.txt"),"-i",str(d/"mezcla.wav"),"-map","0:v","-map","1:a","-c:v","copy","-af","loudnorm=I=-14.5:TP=-2:LRA=11,alimiter=limit=0.8:level=false","-ar","48000","-c:a","aac","-b:a","192k","-shortest","-movflags","+faststart",str(d/f"{d.name}.mp4")],check=True); print("hecho")
 
 if __name__=="__main__":
     d=Path(sys.argv[1]).resolve(); q=(sys.argv[2:] or ["todo"])[0]
