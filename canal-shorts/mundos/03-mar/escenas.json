@@ -1,0 +1,71 @@
+{
+ "timbre": "mundos/voz/narradora.wav",
+ "escenas": [
+  {
+   "id": "levanta",
+   "voz": "El mar se acaba de levantar. Y se va andando.",
+   "tono": "asombrada, con urgencia",
+   "pausa": 0.2
+  },
+  {
+   "id": "piernas",
+   "voz": "Tal cual. Con piernas.",
+   "tono": "incrédula, seca",
+   "pausa": 0.3
+  },
+  {
+   "id": "deja",
+   "voz": "Y deja al aire todo lo que escondía.",
+   "tono": "maravillada",
+   "pausa": 0.2
+  },
+  {
+   "id": "tesoro",
+   "voz": "Barcos de oro. Perlas más grandes que una casa.",
+   "tono": "maravillada, emocionada",
+   "pausa": 0.3
+  },
+  {
+   "id": "pueblo",
+   "voz": "Todos bajan corriendo a llenarse los bolsillos.",
+   "tono": "rápida, con energía",
+   "pausa": 0.25
+  },
+  {
+   "id": "huellas",
+   "voz": "Yo no. Yo sigo sus huellas.",
+   "tono": "decidida, intrigada",
+   "pausa": 0.3
+  },
+  {
+   "id": "cuento",
+   "voz": "Una. Dos. Tres. Y se acaban.",
+   "tono": "lenta, extrañada",
+   "pausa": 0.35
+  },
+  {
+   "id": "clavan",
+   "voz": "Las últimas están clavadas muy hondo. Como cuando frenas.",
+   "tono": "inquieta, bajando la voz",
+   "pausa": 0.35
+  },
+  {
+   "id": "miro",
+   "voz": "Levanto la vista. Y ahí está. Agachado. Mirándonos.",
+   "tono": "susurro asustado",
+   "pausa": 0.45
+  },
+  {
+   "id": "ido",
+   "voz": "El mar no se había ido.",
+   "tono": "susurro de miedo, lento",
+   "pausa": 0.4
+  },
+  {
+   "id": "carrerilla",
+   "voz": "Estaba cogiendo carrerilla.",
+   "tono": "susurro de miedo, muy lento",
+   "pausa": 0.2
+  }
+ ]
+}

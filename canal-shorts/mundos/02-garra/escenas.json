@@ -1,0 +1,78 @@
+{
+ "timbre": "mundos/voz/narradora.wav",
+ "escenas": [
+  {
+   "id": "baja",
+   "voz": "Una garra gigante baja del cielo y se lleva a uno de nosotros.",
+   "tono": "alarmada, con urgencia",
+   "toma": 0,
+   "pausa": 0.22
+  },
+  {
+   "id": "vuelven",
+   "voz": "Siempre vuelven. Pero ninguno cuenta qué hay arriba.",
+   "tono": "misteriosa, bajando la voz",
+   "pausa": 0.25
+  },
+  {
+   "id": "hoy",
+   "voz": "Hoy me ha cogido a mí.",
+   "tono": "asustada, conteniendo la respiración",
+   "pausa": 0.3
+  },
+  {
+   "id": "subo",
+   "voz": "Subo. Y subo. Hasta que el cielo se acaba.",
+   "tono": "maravillada, cada vez más",
+   "pausa": 0.2
+  },
+  {
+   "id": "cristal",
+   "voz": "Es de cristal. Y detrás hay una cara enorme.",
+   "tono": "asombrada, susurrando",
+   "pausa": 0.16
+  },
+  {
+   "id": "quiere",
+   "voz": "Me mira como si yo fuera lo que más quiere en el mundo.",
+   "tono": "tierna, íntima",
+   "pausa": 0.25
+  },
+  {
+   "id": "salida",
+   "voz": "Y entonces veo la salida. Casi la toco.",
+   "tono": "emocionada, con esperanza",
+   "pausa": 0.16
+  },
+  {
+   "id": "abre",
+   "voz": "Y la garra se abre.",
+   "tono": "seca, resignada",
+   "pausa": 0.3
+  },
+  {
+   "id": "siempre",
+   "voz": "Siempre se abre.",
+   "tono": "muy resignada, lenta",
+   "pausa": 0.4
+  },
+  {
+   "id": "entiendo",
+   "voz": "Ahora entiendo por qué nadie lo cuenta.",
+   "tono": "resignada, con ironía",
+   "pausa": 0.35
+  },
+  {
+   "id": "vivimos",
+   "voz": "Vivimos en una máquina de peluches.",
+   "tono": "seria, contundente",
+   "pausa": 0.25
+  },
+  {
+   "id": "trucada",
+   "voz": "Y está trucada.",
+   "tono": "indignada, seca",
+   "pausa": 0.45
+  }
+ ]
+}

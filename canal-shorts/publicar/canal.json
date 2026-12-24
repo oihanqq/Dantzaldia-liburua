@@ -2,8 +2,22 @@
  "nombre": "Nos la coló",
  "id": null,
  "zona": "Europe/Madrid",
- "hora": "18:00",
- "dias": [1, 3, 5],
+ "horas": [
+  "13:30",
+  "16:00",
+  "18:30",
+  "20:30",
+  "22:30"
+ ],
+ "dias": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
  "por_defecto": {
   "idioma": "es-ES",
   "categoria": "24",

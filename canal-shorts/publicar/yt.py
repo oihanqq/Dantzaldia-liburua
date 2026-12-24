@@ -2,7 +2,7 @@
 
   yt.py conexion                          a qué canal dan acceso las claves
   yt.py canal ID                          fija el canal permitido (seguro contra subidas al canal equivocado)
-  yt.py hueco                             próxima fecha libre
+  yt.py hueco [CARPETA]                   próxima fecha libre
   yt.py ficha CARPETA                     revisa subida.json sin subir nada
   yt.py subir CARPETA AAAA-MM-DDTHH:MM    sube y programa (hora de España). También: ahora | privado
   yt.py completar CARPETA                 repite miniatura, subtítulos y listas sin volver a subir el vídeo
@@ -269,13 +269,19 @@ def comentario(carpeta):
     if json.loads((d/"subido.json").read_text("utf8")).get("comentario"): raise Fallo("El comentario ya está puesto")
     r=yt("POST","commentThreads",dict(snippet=dict(channelId=c["id"],videoId=i,topLevelComment=dict(snippet=dict(textOriginal=f["primer_comentario"])))),part="snippet"); guarda(d,comentario=r["id"]); print("✓ comentario publicado. Fijarlo es a mano")
 
-def hueco():
-    C=canal(); c=canal_seguro(); oc=set()
+def hueco(car=None):
+    """Primer hueco libre entre las horas del canal. Si la ficha pide una hora («hora»), el primer día en que esté libre."""
+    C=canal(); c=canal_seguro(); z=zona(); ya=datetime.now(z)+timedelta(hours=1); oc=[]
     for v in ultimos(c):
-        x=v["status"].get("publishAt") or v["snippet"]["publishedAt"]; oc.add(datetime.fromisoformat(x.replace("Z","+00:00")).astimezone(zona()).date())
-    h,m=map(int,C["hora"].split(":")); d=datetime.now(zona()).replace(hour=h,minute=m,second=0,microsecond=0)
-    while d.isoweekday() not in C["dias"] or d.date() in oc or d<datetime.now(zona())+timedelta(hours=1): d+=timedelta(days=1)
-    return d.strftime("%Y-%m-%dT%H:%M")
+        x=v["status"].get("publishAt") or v["snippet"]["publishedAt"]; oc.append(datetime.fromisoformat(x.replace("Z","+00:00")).astimezone(z))
+    pide_=json.loads((Path(car)/"subida.json").read_text("utf8")).get("hora") if car and (Path(car)/"subida.json").exists() else None
+    for n in range(120):
+        dia=datetime.now(z).date()+timedelta(days=n)
+        if dia.isoweekday() not in C["dias"]: continue
+        for h in [pide_] if pide_ else C["horas"]:
+            d=datetime(dia.year,dia.month,dia.day,*map(int,h.split(":")),tzinfo=z)
+            if d>=ya and all(abs((d-o).total_seconds())>=3600 for o in oc): return d.strftime("%Y-%m-%dT%H:%M")
+    raise Fallo("No encuentro hueco en los próximos meses")
 
 # ---------- análisis ----------
 def consulta(**q):
@@ -330,12 +336,12 @@ def main(a):
         c=mi_canal()
         if c["id"]!=r[0]: raise Fallo(f"Las claves abren {c['id']}, no {r[0]}")
         q=canal(); q.update(id=c["id"],nombre=c["snippet"]["title"].strip()); (AQUI/"canal.json").write_text(json.dumps(q,ensure_ascii=False,indent=1)+"\n","utf8"); print("✓ Canal fijado:",q["nombre"])
-    if o=="hueco": h=hueco(); print(h,"·",bonita(fecha(h)))
+    if o=="hueco": h=hueco(*r[:1]); print(h,"·",bonita(fecha(h)))
     if o=="ficha":
         f,mal=ficha(r[0])
         for k in("titulo","descripcion","etiquetas","categoria","idioma","contenido_ia","promocion_pagada","para_ninos","listas","video","miniatura","primer_comentario"): print(f"{k}: {f.get(k)}")
         print("subtitulos:",[(str(s['ruta']),s["idioma"]) for s in f.get("subtitulos",[])]); print("✓ Lista para subir" if not mal else "✗ "+"\n✗ ".join(mal)); return int(bool(mal))
-    if o=="subir": return int(not subir(r[0],r[1] if len(r)>1 else hueco()))
+    if o=="subir": return int(not subir(r[0],r[1] if len(r)>1 else hueco(r[0])))
     if o=="completar": return int(not completar(r[0]))
     if o=="comprobar": return int(not comprobar(r[0]))
     if o=="comentario": comentario(r[0])

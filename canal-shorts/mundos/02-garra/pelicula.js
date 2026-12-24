@@ -1,0 +1,22 @@
+// mundos: garra maquina
+/* Una garra baja del cielo y se lleva a uno de nosotros. */
+function guion(E,q){
+ const lleva=q('baja','lleva'),vu=E.vuelven.a,hoy=E.hoy.a,cog=q('hoy','cogido'),subo=E.subo.a,aca=q('subo','acaba'),cri=E.cristal.a,cara=q('cristal','cara'),qui=E.quiere.a,sal=E.salida.a,casi=q('salida','Casi'),abre=E.abre.a,abr=q('abre','abre'),sie=E.siempre.a,ent=E.entiendo.a,viv=E.vivimos.a,tru=E.trucada.a,fin=E.trucada.b;
+ function uno(t){const g=lleva-.25,y=t<g?mz(9.6,6.1,S(0,g-.1,t)):6.1+26*ac(g+.2,vu+.1,t),o=1-S(g-.12,g+.14,t),pe=t<g+.2?0:26*ac(g+.2,vu+.1,t),sa=.10*pul(g,.25,t);
+  return{mundo:'garra',uA:[0,y,-3,mz(.02,1,o)],uF:[0,1.55+pe,-3,1.35],uC:[-2.5,3.0+.12*Math.sin(t*4),1.6,.72],uD:[0,0,mz(3.0,2.8,L(0,vu,t)),-.35],uE:[0,1,0,1],uOjo:su3(mz([1.2,3.4,6.6],[1.9,3.3,8.0],S(0,g,t)),tie(t,sa)),uMira:[-.2,mz(6.6,4.7,S(0,g,t))+10*ac(g+.3,vu+.1,t),-3],uLente:mz(1.02,1.12,S(0,g,t))}}
+ function dos(t){const u=L(vu,hoy,t);return{mundo:'garra',uA:[5,mz(15,46,u),-26,.05],uF:[5,mz(10.6,41.6,u),-26,1.35],uC:[-.9,2.9+.1*Math.sin(t*4),6.2,.95],uD:[0,0,mz(.05,.55,S(.15,.6,u))-0,mz(0,-.15,u)],uE:[0,1,0,1],uOjo:[mz(.6,-.2,u),mz(2.7,2.2,u),mz(13.4,12.2,u)],uMira:[mz(.4,1.2,u),mz(5.2,6.6,u),-6],uLente:1.15}}
+ function tres(t){const u=L(hoy,cog,t),c=S(cog-.12,cog+.1,t),y=mz(17,8.2,S(0,.95,u))+(t>cog+.15?ac(cog+.15,subo+.6,t)*9:0);
+  return{mundo:'garra',uA:[0,y,1,1-c],uC:[0,Math.max(3.4,y-4.2)+(c<1?.0:0),1,.95],uD:[0,0,.12*Math.sin(t*20)*c,-.25*(1-c)],uE:[0,1,0,1],uOjo:su3([.8,2.4,mz(11.5,9.6,u)],tie(t,.16*pul(cog,.25,t))),uMira:[0,mz(6.2,4.8,u)+(y-8.2)*(t>cog+.15?.8:0),1],uLente:1.15}}
+ function cua(t){const u=L(subo-.1,cri,t),y=mz(13,54,u**1.5),n=S(aca-.05,aca+.45,t);
+  return{mundo:'garra',uA:[Math.sin(t*2)*.4,y,-3,.02],uC:[Math.sin(t*2)*.4,y-3.9,-3,.85],uD:[0,0,mz(.25,.5,u),.1*Math.sin(t*3)],uE:[n,1,0,1],uOjo:[mz(2.2,-2.6,u),y+mz(.5,3.6,u),mz(7.8,9.5,u)],uMira:[0,y-mz(3.2,6.6,u),-3],uLente:1.12,uGiro:.16*Math.sin(t*1.3)}}
+ function cin(t){const u=S(cara-.55,cara+.35,t),v=L(cri,qui,t);
+  return{mundo:'garra',uA:[-1.6,44,-6,.02],uC:[-1.6,40.1,-6,.85],uD:[0,0,mz(1.2,2.75,S(.1,.6,v)),0],uB:[mz(14,2.5,u),mz(12,35.5,u),mz(-78,-54,u),19],uE:[1,1,0,0],uOjo:[mz(-.6,.3,v),mz(41.5,41,v),mz(5.5,8.8,v)],uMira:[0,mz(41,37.6,u),-40],uLente:1.05}}
+ function sei(t){const v=L(qui,sal,t),w=S(sal-.45,sal,t);return{mundo:'garra',uA:[-2.6,45,-14,.02],uC:[-2.6,41.1,-14,.85],uD:[0,0,mz(2.6,3.0,v),0],uB:[2.5,mz(35.5,36.4,v),mz(-54,-46,v),19],uE:[1,1,0,0],uOjo:[mz(.4,1.2,v),40,mz(2,-3.5,v)],uMira:[1.6,38,-40],uLente:mz(1.05,1.2,v)}}
+ function sie1(t){const v=L(sal,abre,t),x=mz(-9,5.4,S(.05,.95,v)),z=mz(2,-15,S(.05,.95,v));return{mundo:'garra',uA:[x,26,z,.02],uC:[x,22.1,z,.95],uD:[0,0,mz(2.6,2.9,v),.45],uG:[11,3.2,-23,4.4],uE:[1,1,0,1],uOjo:[x-4.5,30,z+9.5],uMira:mz([x+2,20,z],[8,12,-18],S(.1,.8,v)),uLente:1.0,uGiro:.08*Math.sin(t*2)}}
+ function och(t){const o=S(abr-.10,abr+.08,t),c=ac(abr+.05,sie+.1,t);return{mundo:'garra',uA:[6.2,24,-16,o],uC:[6.2,20.1-c*17,-16,.95],uD:[0,0,.4+c*2,-.5*c],uG:[11,3.2,-23,4.4],uE:[1,1,0,1],uOjo:su3([mz(4.6,5.4,c),mz(25.5,27.5,c),mz(-8.2,-10.5,c)],tie(t,.10*pul(abr,.15,t))),uMira:[6.6,mz(20,9,c),-17],uLente:1.0}}
+ function nue(t){const v=L(sie-.05,ent,t);return{mundo:'garra',uB:[0,35.5,-54,19],uA:[0,80,0,1],uE:[1,0,0,0],uOjo:[0,38,mz(-2,-10,v)],uMira:[0,36.6,-54],uLente:mz(1.25,1.32,v)}}
+ function die(t){const v=L(ent,viv,t),b=ent+.16,c=t<b?5*(1-L(ent-.1,b,t)):.5*Math.abs(Math.sin((t-b)*9))*pul(b,.25,t);return{mundo:'garra',uA:[2,mz(20,42,v),-24,.6],uC:[0,2.7+c,3,.95],uD:[0,0,.08*Math.sin(t*2),mz(-.05,.12,S(.5,.9,v))],uE:[1,1,0,1],uOjo:[mz(.7,.3,v),mz(3.3,3.0,v),mz(12.2,9.4,v)],uMira:[0,mz(4.1,3.5,v),0],uLente:1.2}}
+ function maq(t){const u=S(viv-.1,tru+.05,t),w=S(tru-.05,fin+.3,t),g=L(tru,fin,t);
+  return{mundo:'maquina',uA:[mz(6,mz(.2,6,S(.45,1,g)),S(viv,tru+.25,t)),mz(1,0,S(tru+.1,tru+.35,t))+.9*S(tru+.45,tru+.6,t),0,0],uOjo:[mz(mz(1.5,6,u),0,w),mz(mz(-1.5,3,u),7,w),mz(mz(11,34,u),47,w)],uMira:[0,mz(mz(-2,1,u),.5,w),0],uLente:mz(1.05,1.15,u)}}
+ return monta([[0,uno],[vu-.08,dos,.16],[hoy-.08,tres],[subo-.1,cua,.14],[cri-.1,cin,.16],[qui,sei],[sal-.1,sie1,.16],[abre-.05,och],[sie-.05,nue],[ent-.1,die],[viv-.12,maq,.18]],
+  t=>({vel:Math.max(.5*ac(lleva+.1,vu,t)*(t<vu?1:0),.35*S(subo+.4,cri,t)*(t<cri?1:0),.7*ac(abr+.1,sie,t)*(t<sie?1:0)),blanco:F(.45*pul(lleva-.25,.06,t)+.5*pul(cog,.06,t)+.55*cam(aca+.15,.10,t)+.5*cam(viv-.04,.08,t)),negro:S(GG.dur-.12,GG.dur-.04,t)}))}

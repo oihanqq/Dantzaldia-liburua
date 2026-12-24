@@ -1,0 +1,77 @@
+{
+ "timbre": "mundos/voz/narradora.wav",
+ "escenas": [
+  {
+   "id": "ojo",
+   "voz": "No le quites ojo al gigante rosa.",
+   "tono": "advertencia, íntima y firme",
+   "pausa": 0.25
+  },
+  {
+   "id": "cerca",
+   "voz": "Cada vez que parpadeas, está más cerca.",
+   "tono": "advertencia, inquietante",
+   "pausa": 0.3
+  },
+  {
+   "id": "ves",
+   "voz": "¿Lo ves?",
+   "tono": "susurro",
+   "pausa": 0.35
+  },
+  {
+   "id": "mires",
+   "voz": "Mientras lo mires, no se mueve.",
+   "tono": "tranquilizadora, susurrando",
+   "pausa": 0.3
+  },
+  {
+   "id": "dicho",
+   "voz": "Te he dicho que lo mires.",
+   "tono": "firme, asustada",
+   "pausa": 0.3
+  },
+  {
+   "id": "clavado",
+   "voz": "Solo tiene un ojo. Y lo tiene clavado en ti.",
+   "tono": "susurro inquietante",
+   "pausa": 0.4
+  },
+  {
+   "id": "brazos",
+   "voz": "Ahora levanta los brazos.",
+   "tono": "asustada, conteniendo la respiración",
+   "pausa": 0.35
+  },
+  {
+   "id": "arbol",
+   "voz": "Espera. Fíjate en el árbol de al lado.",
+   "tono": "extrañada, cayendo en la cuenta",
+   "pausa": 0.25
+  },
+  {
+   "id": "mismo",
+   "voz": "Siempre ha estado al lado del mismo árbol.",
+   "tono": "cayendo en la cuenta, lenta",
+   "pausa": 0.35
+  },
+  {
+   "id": "movido",
+   "voz": "Él no se ha movido nunca.",
+   "tono": "susurro de asombro",
+   "pausa": 0.45
+  },
+  {
+   "id": "tu",
+   "voz": "Te estás moviendo tú.",
+   "tono": "susurro de miedo, contundente",
+   "pausa": 0.5
+  },
+  {
+   "id": "pares",
+   "voz": "Y lleva todo este rato gritándote que pares.",
+   "tono": "susurro de miedo, lento",
+   "pausa": 0.2
+  }
+ ]
+}

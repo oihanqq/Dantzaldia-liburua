@@ -1,0 +1,71 @@
+{
+ "timbre": "mundos/voz/narradora.wav",
+ "escenas": [
+  {
+   "id": "rota",
+   "voz": "La luna se ha roto. Y algo nos mira desde dentro.",
+   "tono": "alarmada, con urgencia",
+   "pausa": 0.25
+  },
+  {
+   "id": "crac",
+   "voz": "Crac. Otra grieta. El cielo entero tiembla.",
+   "tono": "tensa, asustada",
+   "pausa": 0.3
+  },
+  {
+   "id": "esconde",
+   "voz": "Todo el mundo se esconde. Yo no puedo dejar de mirar.",
+   "tono": "asustada y fascinada",
+   "pausa": 0.25
+  },
+  {
+   "id": "abre",
+   "voz": "Y entonces, la luna se abre.",
+   "tono": "conteniendo la respiración",
+   "pausa": 0.45
+  },
+  {
+   "id": "pollito",
+   "voz": "Y sale un pollito.",
+   "tono": "desconcertada, divertida",
+   "pausa": 0.35
+  },
+  {
+   "id": "tamano",
+   "voz": "Un pollito del tamaño de un país.",
+   "tono": "divertida, enternecida",
+   "pausa": 0.35
+  },
+  {
+   "id": "reimos",
+   "voz": "Lloramos de risa. Tanto miedo, y la luna solo era un huevo.",
+   "tono": "aliviada, riéndose",
+   "pausa": 0.3
+  },
+  {
+   "id": "deja",
+   "voz": "Pero el pollito deja de piar. Nos mira. Y pega la oreja al suelo.",
+   "tono": "inquieta, bajando la voz",
+   "pausa": 0.45
+  },
+  {
+   "id": "llama",
+   "voz": "Está escuchando a alguien.",
+   "tono": "susurro inquieto",
+   "pausa": 0.55
+  },
+  {
+   "id": "suena",
+   "voz": "Crac.",
+   "tono": "susurro seco",
+   "pausa": 0.6
+  },
+  {
+   "id": "arriba",
+   "voz": "Y esta vez no ha sonado arriba.",
+   "tono": "susurro de miedo, muy lento",
+   "pausa": 0.7
+  }
+ ]
+}

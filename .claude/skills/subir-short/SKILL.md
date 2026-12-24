@@ -14,7 +14,7 @@ El repositorio es **público**: nunca guardes claves en él ni repitas sus valor
    Miniatura vertical sin subtítulos: `node canal-shorts/mundos/rodar.js CARPETA CARPETA/tiempos.json 1 foto CARPETA/miniatura.jpg SEGUNDO`. Mírala antes de usarla.
    Si hay patrocinio o producto pagado, `promocion_pagada` va en `true`; si dudas, pregunta.
 2. **Comprueba:** `conexion` y `ficha CARPETA`. Si el canal no coincide o faltan claves, para y dilo. No cambies `canal.json` sin que el usuario confirme el canal por su nombre.
-3. **Fecha:** la que diga, en hora de España. Si no dice, `hueco`.
+3. **Fecha:** la que diga, en hora de España. Si no dice, `hueco CARPETA`: respeta la `hora` de su ficha y las cinco horas del canal.
 4. **Un único sí.** Enseña en un mensaje corto: canal, título, descripción, miniatura, fecha, IA, promoción, público infantil, idioma, subtítulos, listas y primer comentario. Sube solo después del sí; ese sí cubre también el comentario.
 5. **Sube:** `subir CARPETA AAAA-MM-DDTHH:MM` con el tiempo máximo del comando. Si se corta, repite el mismo comando: sigue por donde iba. Si el vídeo ya está y falta algo, `completar CARPETA`.
    Con alguna ✗, arréglalo o dilo. Guarda `subido.json` en git.

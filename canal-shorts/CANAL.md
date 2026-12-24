@@ -118,9 +118,25 @@ Seis, y **solo si casi nadie las ha contado en español**. Mejor buscarlas donde
 
 Descartadas por repetidas: salmón, tanques inflables, barco-isla y carrito de móviles. Las patatas vigiladas también tienen ya un Short de 119.800. El concursante de 1984 está sin mirar.
 
-## La prueba: 12 Shorts en 4 semanas
+## Ritmo: 5 al día
 
-Tres por semana. **6 cuentos propios y 6 historias reales poco contadas**, alternados y siempre con la voz del engañado. Cambiamos una sola cosa para saber qué funciona.
+Lo decidió el dueño del canal el 24 de diciembre de 2026. Hora de España, todos los días:
+
+| Hora | Qué va | Por qué |
+|---|---|---|
+| 13:30 | El que se entiende más rápido | Antes de comer |
+| 16:00 | Espectáculo | Sobremesa: [un estudio de 301.000 vídeos](https://www.socialpilot.co/es/insights/best-time-to-post-on-youtube) da su mejor tramo de 14:00 a 16:00 entre semana |
+| 18:30 | El más completo | Tarde |
+| 20:30 | El de noche | Ya está oscuro |
+| 22:30 | El inquietante | En la cama y con el móvil |
+
+La mañana se evita: en [canales europeos](https://www.iconosquare.com/es/blog/mejor-hora-para-subir-videos-a-youtube) rinde un 9 % por debajo entre semana. **Ninguno de esos estudios separa los Shorts ni España**: son un punto de partida. A las dos semanas mandan nuestros datos.
+
+**El riesgo de este ritmo no es YouTube, es la calidad.** No he encontrado ningún límite por publicar mucho, pero sí deja de pagar lo repetitivo. Si un día no hay cinco historias con mundos nuevos, se publican menos.
+
+## La prueba original: 12 Shorts en 4 semanas (sustituida por el ritmo de arriba)
+
+Eran tres por semana. **6 cuentos propios y 6 historias reales poco contadas**, alternados y siempre con la voz del engañado. Cambiamos una sola cosa para saber qué funciona.
 
 | Resultado (**supuesto**) | Qué hacemos |
 |---|---|
@@ -144,6 +160,6 @@ Empezando hoy no llegamos antes del cambio. Y 20 millones en 90 días son 222.00
 YouTube no paga el contenido [genérico o repetitivo](https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/). Usar IA está permitido; fabricar vídeos casi iguales, no. Así que:
 
 - Guion propio, con fuente si es real, y nada traducido ni copiado de otro canal.
-- Tres buenos por semana antes que tres al día.
+- Cinco al día solo si los cinco son distintos: mundo, monstruo, broma y final. Si no, menos.
 - La voz es sintética, así que lo demás tiene que ser claramente nuestro: guion, personajes, dibujos y sonido propios. Nada de plantillas repetidas.
 - Nada de enseñar a estafar: el engañado es poderoso o el daño es leve.
