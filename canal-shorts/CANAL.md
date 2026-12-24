@@ -83,6 +83,9 @@ En *Érase un listillo*, además, los cuentos pasan a menudo de 50.000 y varias 
 
 ## Montar el canal
 
+**Estado (24 de diciembre):** se publica en KINETIC (`UCO7kTsiu51yo16C5HKj16CQ`), por decisión del dueño. Ya están puestas la descripción, las palabras clave, el país y la cabecera (`publicar/canal_marca.py`, imágenes en `marca/`).
+YouTube no deja cambiar por programa el nombre, el usuario ni la foto: van a mano. Lo que había antes está en `publicar/canal-antes.json`.
+
 - **Nombre:** Nos la coló
 - **Usuario:** `@NosLaColo`. El 24 de diciembre no existía ningún canal con él; compruébalo al crearlo.
 - **Descripción:**

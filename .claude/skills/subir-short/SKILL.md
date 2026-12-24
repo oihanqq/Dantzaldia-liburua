@@ -20,3 +20,5 @@ El repositorio es **público**: nunca guardes claves en él ni repitas sus valor
    Con alguna ✗, arréglalo o dilo. Guarda `subido.json` en git.
 6. **Al publicarse:** programa un aviso 10 minutos después de la hora; entonces `comprobar` y `comentario`.
 7. **Respuesta:** enlace, fecha y lo que queda a mano: fijar el comentario y, si quiere, el vídeo relacionado.
+
+**Nunca pruebes contra el canal real.** Abrir una subida ya crea un vídeo vacío, aunque no se envíe el archivo. Para probar, `publicar/pruebas.py`, que usa un YouTube simulado.
