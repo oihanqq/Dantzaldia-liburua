@@ -14,3 +14,4 @@ canal-shorts/mundos/*/lista.txt
 env_*
 *client_secret*.json
 canal-shorts/publicar/__pycache__/
+canal-shorts/mundos/__pycache__/
